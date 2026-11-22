@@ -1,2142 +1,436 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-
-<!-- ═══ PRIMARY META ═══ -->
-<title>GeoWind — Urban Wind Turbine | CES 2026 Innovation Awards Honoree</title>
-<meta name="description" content="GeoWind: the world's first icosahedron-frame vertical-axis wind turbine (VAWT). CES 2026 Innovation Awards Honoree · iF Design Award 2026. Silent urban wind energy + real-time climate data for rooftops, ports, and campuses. Pre-order GW600, GW1200, GW1800.">
-<meta name="keywords" content="urban wind turbine, vertical axis wind turbine, VAWT, icosahedron wind turbine, rooftop wind turbine, small wind turbine, geodesic wind turbine, silent wind turbine, clean energy, renewable energy, GeoWind, CES 2026, wind energy for cities, micro wind turbine, off-grid wind power, climate data, hyper-local weather, smart wind turbine, GW600, GW1200, GW1800, urban climate grid, AI weather node">
-<meta name="author" content="GeoWind">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<link rel="canonical" href="https://geowind.kr/">
-<link rel="alternate" hreflang="en" href="https://geowind.kr/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoWind — 기하학이 에너지가 되는 곳 | 정이십면체 수직축 풍력 터빈</title>
+<meta name="description" content="정이십면체(이코사헤드론) 기하학으로 설계한 수직축 풍력 터빈(VAWT). 황금비 날개, 전방향 바람, 기후 데이터 노드. CES 2026 혁신상 Honoree, iF Design Award 2026 Winner.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://geowind.energy/">
+<link rel="alternate" hreflang="ko-KR" href="https://geowind.energy/">
+<link rel="alternate" hreflang="en" href="https://geowind.energy/en/">
+<link rel="alternate" hreflang="x-default" href="https://geowind.energy/">
 <link rel="alternate" hreflang="en-US" href="https://geowind.us/">
 <link rel="alternate" hreflang="en-CA" href="https://geowind.ca/">
 <link rel="alternate" hreflang="fr-CA" href="https://geowind.ca/fr/">
-<link rel="alternate" hreflang="x-default" href="https://geowind.kr/">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<!-- ═══ GEO ═══ -->
-<meta name="geo.region" content="KR">
-<meta name="geo.placename" content="Seoul, Korea">
-<meta name="geo.position" content="37.5665;126.9780">
-<meta name="ICBM" content="37.5665, 126.9780">
-
-<!-- ═══ OPEN GRAPH ═══ -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1561b8">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://geowind.kr/">
 <meta property="og:site_name" content="GeoWind">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="GeoWind — Wind Energy Reimagined for Cities">
-<meta property="og:description" content="The world's first icosahedron-frame VAWT. CES 2026 Innovation Awards Honoree · iF Design Award 2026. 475 inbound inquiries from 50+ countries with $0 marketing. Silent, self-powered urban wind + AI climate grid.">
-<meta property="og:image" content="https://geowind.kr/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="GeoWind — 기하학이 에너지가 되는 곳 | 정이십면체 수직축 풍력 터빈">
+<meta property="og:description" content="정이십면체(이코사헤드론) 기하학으로 설계한 수직축 풍력 터빈(VAWT). 황금비 날개, 전방향 바람, 기후 데이터 노드. CES 2026 혁신상 Honoree, iF Design Award 2026 Winner.">
+<meta property="og:url" content="https://geowind.energy/">
+<meta property="og:image" content="https://geowind.energy/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GeoWind icosahedron wind turbine — CES 2026 Innovation Awards Honoree. Wind Energy Reimagined for Cities.">
-<meta property="og:image:type" content="image/png">
-
-<!-- ═══ TWITTER CARD ═══ -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@geowind">
-<meta name="twitter:creator" content="@geowind">
-<meta name="twitter:title" content="GeoWind — Wind Energy Reimagined for Cities">
-<meta name="twitter:description" content="World's first icosahedron-frame VAWT. CES 2026 Innovation Awards Honoree. 475 inbound inquiries from 50+ countries. Silent urban wind + AI climate intelligence.">
-<meta name="twitter:image" content="https://geowind.kr/og-image.png">
-<meta name="twitter:image:alt" content="GeoWind — CES 2026 Innovation Awards Honoree">
-
-<!-- ═══ STRUCTURED DATA (JSON-LD) ═══ -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://geowind.kr/#organization",
-      "name": "GeoWind",
-      "url": "https://geowind.kr",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://geowind.kr/og-image.png"
-      },
-      "description": "GeoWind makes the world's first icosahedron-frame vertical-axis wind turbine (VAWT). CES 2026 Innovation Awards Honoree · iF Design Award 2026.",
-      "foundingDate": "2024",
-      "foundingLocation": "Seoul, Korea",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+82-10-2662-1327",
-        "email": "info@geowind.kr",
-        "contactType": "sales",
-        "availableLanguage": ["English", "Korean"]
-      },
-      "award": [
-        "CES 2026 Innovation Awards Honoree — Sustainability & Energy Transition",
-        "iF Design Award 2026"
-      ],
-      "subjectOf": [
-        {
-          "@type": "WebPage",
-          "url": "https://patents.google.com/patent/WO2024195964A1/en",
-          "name": "WO2024195964A1 Wind power generation apparatus (PCT/KR2023/019844)"
-        },
-        {
-          "@type": "WebPage",
-          "url": "https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/",
-          "name": "CES 2026 Innovation Awards Honoree: Grassroots Climate Grid, AI-Powered Wind & Climate Infrastructure by GeoWind"
-        },
-        {
-          "@type": "WebPage",
-          "url": "https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799",
-          "name": "iF Design Award 2026: GeoWind GW1200 Geodesic Vertical Axis Wind Turbine"
-        }
-      ],
-      "sameAs": [
-        "https://ir.geowind.kr",
-        "https://schemes.geowind.kr",
-        "https://geowind.us",
-        "https://geowind.ca",
-        "https://movement.geowind.kr",
-        "https://www.instagram.com/geowind.kr"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://geowind.kr/#website",
-      "url": "https://geowind.kr",
-      "name": "GeoWind",
-      "publisher": {"@id": "https://geowind.kr/#organization"}
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://geowind.kr/#webpage",
-      "url": "https://geowind.kr",
-      "name": "GeoWind — Wind Energy Reimagined for Cities",
-      "description": "The world's first icosahedron-frame VAWT. CES 2026 Innovation Awards Honoree · iF Design Award 2026. Silent urban wind energy + real-time climate intelligence.",
-      "isPartOf": {"@id": "https://geowind.kr/#website"},
-      "about": {"@id": "https://geowind.kr/#organization"},
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://geowind.kr/og-image.png"
-      }
-    },
-    {
-      "@type": "Product",
-      "name": "GeoWind GW1800 Urban Wind Turbine",
-      "brand": {"@id": "https://geowind.kr/#organization"},
-      "description": "Icosahedron-frame vertical-axis wind turbine for urban campuses and ports. ≤45dB silent operation, full climate sensor suite. 2026 commercial target model.",
-      "category": "Renewable Energy / Wind Turbine",
-      "url": "https://geowind.kr/#products",
-      "award": "CES 2026 Innovation Awards Honoree",
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/PreOrder",
-        "seller": {"@id": "https://geowind.kr/#organization"}
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is a GeoWind turbine?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "GeoWind makes the world's first icosahedron-frame vertical-axis wind turbine (VAWT). The geodesic geometry allows omnidirectional wind capture at ≤45dB — quiet enough for schools, hospitals, and urban rooftops."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much power does a GeoWind turbine generate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "GeoWind output scales with icosahedral edge length — larger models deliver more power at the same wind speed. All models start generating from approximately 4 m/s cut-in speed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What awards has GeoWind won?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "GeoWind is a CES 2026 Innovation Awards Honoree in the Sustainability & Energy Transition category and an iF Design Award 2026 recipient for urban installation viability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does GeoWind collect climate data?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Every GeoWind turbine is a smart sensor node that streams wind speed, temperature, humidity, and air quality data 24/7, forming a hyper-local AI climate grid at 1/10th the cost of conventional weather stations."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
+<meta name="twitter:title" content="GeoWind — 기하학이 에너지가 되는 곳 | 정이십면체 수직축 풍력 터빈">
+<meta name="twitter:description" content="정이십면체(이코사헤드론) 기하학으로 설계한 수직축 풍력 터빈(VAWT). 황금비 날개, 전방향 바람, 기후 데이터 노드. CES 2026 혁신상 Honoree, iF Design Award 2026 Winner.">
+<meta name="twitter:image" content="https://geowind.energy/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://geowind.energy/#org", "name": "GeoWind", "alternateName": ["GeoWind", "지오윈드"], "url": "https://geowind.energy/", "email": "info@geowind.kr", "logo": "https://geowind.energy/apple-touch-icon.png", "address": {"@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR"}, "award": ["CES 2026 Innovation Awards Honoree", "iF Design Award 2026"], "sameAs": ["https://geowind.kr", "https://geowind.us", "https://geowind.ca", "https://www.instagram.com/geowind.kr"], "subjectOf": [{"@type": "WebPage", "url": "https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/", "name": "CES 2026 Innovation Awards Honoree"}, {"@type": "WebPage", "url": "https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799", "name": "iF Design Award 2026: GeoWind GW1200"}, {"@type": "WebPage", "url": "https://patents.google.com/patent/WO2024195964A1/en", "name": "WO2024195964A1 Wind power generation apparatus (PCT/KR2023/019844)"}, {"@type": "ScholarlyArticle", "url": "https://arxiv.org/abs/2603.00017", "identifier": "arXiv:2603.00017", "sameAs": "https://doi.org/10.48550/arXiv.2603.00017"}]}, {"@type": "WebSite", "@id": "https://geowind.energy/#website", "url": "https://geowind.energy/", "name": "GeoWind", "inLanguage": "ko-KR", "publisher": {"@id": "https://geowind.energy/#org"}}, {"@type": "WebPage", "url": "https://geowind.energy/", "name": "GeoWind — 기하학이 에너지가 되는 곳 | 정이십면체 수직축 풍력 터빈", "description": "정이십면체(이코사헤드론) 기하학으로 설계한 수직축 풍력 터빈(VAWT). 황금비 날개, 전방향 바람, 기후 데이터 노드. CES 2026 혁신상 Honoree, iF Design Award 2026 Winner.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://geowind.energy/#website"}}, {"@type": "VideoObject", "name": "정이십면체 GeoWind 로터 회전 영상", "description": "한국의 고등학교 옥상에 설치된 GeoWind 수직축 풍력 터빈 로터가 회전하는 모습.", "thumbnailUrl": "https://geowind.energy/images/hero-poster.jpg", "contentUrl": "https://geowind.energy/images/hero-loop.mp4", "uploadDate": "2026-11-20", "duration": "PT9S"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root {
-  --black: #070a0f;
-  --deep: #0b1220;
-  --teal: #00e5cc;
-  --teal-dim: #00b8a3;
-  --gold: #c9a84c;
-  --gold-dim: #a8893d;
-  --red: #ff4d4d;
-  --red-dim: rgba(255,77,77,0.15);
-  --white: #f0f4f8;
-  --muted: #8a9bb5;
-  --card: rgba(255,255,255,0.04);
-  --border: rgba(255,255,255,0.08);
-  --border-teal: rgba(0,229,204,0.2);
-}
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html {
-  scroll-behavior: smooth;
-  overflow-x: hidden;
-  max-width: 100%;
-}
-body {
-  background: var(--black);
-  color: var(--white);
-  font-family: 'DM Sans', sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
-  overflow-x: hidden;
-  max-width: 100%;
-  width: 100%;
-}
-body::before {
-  content: '';
-  position: fixed; inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-  pointer-events: none; z-index: 999; opacity: 0.4;
-}
+/* VOICE: calm, confident, plain; bilingual EN/FR for Canada.
+   IDEA: an engineering plate — one shape, drawn large, scaled to every size.
+   PICTURE: the ten-wing icosahedral rotor, drawn live on canvas, turning in the hero.
+   COLOUR and TYPE: one committed wind-blue field, white, ink, aluminium; cyan only for the point that matters. Archivo expanded 800 for headlines, Archivo for text.
+   LAYOUT: full-bleed bands, strict left edge, photos in a loose mosaic, one big number. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#08111f);
+  --ink:light-dark(#0d1b2e,#e7edf4);
+  --mute:light-dark(#4b5b6f,#9db0c4);
+  --line:light-dark(#d5dde6,#22324a);
+  --metal:light-dark(#e9eef3,#121f33);
+  --field:light-dark(#1561b8,#0d3c78);
+  --cyan:#17a7b8;
+  --w:1240px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans KR",Archivo,system-ui,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--w);margin:0 auto}
+.band{padding:clamp(56px,8vw,128px) max(5vw,20px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans KR",sans-serif;font-weight:800;word-break:keep-all;font-stretch:118%;font-variation-settings:"wdth" 118;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,8.4vw,112px);max-width:11ch}
+h2{font-size:clamp(32px,4.6vw,56px)}
+h3{font-size:22px;line-height:1.15}
+p{margin:0}
+.lede{font-size:clamp(22px,2.6vw,32px);line-height:1.35;max-width:30ch;font-weight:500}
+.mute{color:var(--mute)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:2px}
 
-/* NAV */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  padding: 20px 48px;
-  display: flex; align-items: center; justify-content: space-between;
-  background: rgba(7,10,15,0.85);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-  transition: all 0.3s;
-}
-.nav-logo {
-  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 20px;
-  color: var(--white); text-decoration: none; letter-spacing: -0.5px;
-  display: flex; align-items: center; gap: 10px;
-}
-.nav-logo-dot {
-  width: 8px; height: 8px; background: var(--teal);
-  border-radius: 50%; animation: pulse 2s ease-in-out infinite;
-}
-@keyframes pulse {
-  0%,100% { opacity:1; transform:scale(1); }
-  50% { opacity:0.5; transform:scale(1.3); }
-}
-.nav-links { display: flex; gap: 32px; list-style: none; margin-left: auto; margin-right: 24px; }
-.nav-links a {
-  color: var(--muted); text-decoration: none; font-size: 14px;
-  font-weight: 500; transition: color 0.2s; letter-spacing: 0.3px;
-}
-.nav-links a:hover { color: var(--white); }
-.nav-cta {
-  background: var(--teal); color: #070a0f;
-  padding: 10px 22px; border-radius: 8px;
-  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 14px;
-  text-decoration: none; transition: all 0.2s;
-}
-.nav-cta:hover { background: var(--teal-dim); }
-/* Regional site switcher */
-.nav-region { display: flex; align-items: center; gap: 2px; margin-left: 0; margin-right: 16px; padding: 3px; border: 1px solid var(--border); border-radius: 8px; }
-.nav-region a { color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.5px; padding: 6px 10px; border-radius: 6px; transition: color 0.2s, background 0.2s; }
-.nav-region a:hover { color: var(--white); }
-.nav-region a[aria-current="page"] { color: var(--white); background: rgba(255,255,255,0.08); }
-.mobile-region { display: flex; gap: 8px; padding: 14px 8px; border-bottom: 1px solid var(--border); }
-.mobile-region span { color: var(--muted); font-size: 14px; margin-right: 4px; align-self: center; }
-.mobile-menu .mobile-region a { flex: 1; text-align: center; padding: 10px 0; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; }
-.mobile-menu .mobile-region a[aria-current="page"] { background: rgba(255,255,255,0.08); }
+/* header */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,20px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-variation-settings:"wdth" 118;font-size:20px}
+.logo svg{width:30px;height:30px}
+.nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.nav a{text-decoration:none;font-size:15px;padding:10px 0}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+@media(max-width:820px){.nav{display:none}.top .btn{margin-left:auto}}
 
-/* Hamburger button (hidden on desktop) */
-.nav-burger {
-  display: none; flex-direction: column; justify-content: center; gap: 5px;
-  width: 44px; height: 44px; padding: 10px; margin-left: 4px;
-  background: transparent; border: none; cursor: pointer; z-index: 110;
-}
-.nav-burger span {
-  display: block; width: 100%; height: 2px; border-radius: 2px;
-  background: var(--white); transition: transform 0.3s, opacity 0.2s;
-}
-.nav-burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-.nav-burger.open span:nth-child(2) { opacity: 0; }
-.nav-burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 61px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:#3a5470;overflow:hidden;padding:clamp(24px,3vw,40px) max(3vw,16px)}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,30,.38) 0%,rgba(6,16,30,.46) 55%,rgba(6,16,30,.66) 100%)}
+.hero>*:not(video){position:relative;z-index:1}
+.hero h1{font-size:clamp(54px,10.4vw,176px);line-height:.94;letter-spacing:-.025em;max-width:none;display:flex;flex-direction:column}
+.hero h1 span:last-child{align-self:flex-end}
+.hero .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:clamp(28px,4vw,56px)}
+.hero p{max-width:40ch;font-size:clamp(17px,1.5vw,20px);color:#e6eef7}
+.hero .acts{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+.hero .btn{background:#fff;color:#0d1b2e}
+.hero .btn.ghost{background:transparent;color:#fff}
+.honors{font-size:14px;color:#e6eef7;display:grid;gap:4px;text-align:right}
+.vctl{position:absolute!important;z-index:2!important;top:16px;right:16px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.7);background:rgba(6,16,30,.3);color:#fff;font:600 13px Archivo,sans-serif;cursor:pointer}
+@media(max-width:700px){.hero h1 span:last-child{align-self:flex-start}.honors{text-align:left}}
 
-/* Mobile menu panel */
-.mobile-menu {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 105;
-  background: rgba(7,10,15,0.98);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-  padding: 76px 20px 24px;
-  display: flex; flex-direction: column; gap: 4px;
-  transform: translateY(-100%);
-  opacity: 0; pointer-events: none;
-  transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), opacity 0.25s;
-}
-.mobile-menu.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
-.mobile-menu a {
-  color: var(--white); text-decoration: none; font-size: 16px; font-weight: 500;
-  padding: 14px 8px; border-bottom: 1px solid var(--border); letter-spacing: 0.3px;
-}
-.mobile-menu a:last-child { border-bottom: none; }
-.mobile-menu-cta {
-  margin-top: 12px; background: var(--teal); color: #070a0f !important;
-  font-family: 'Syne', sans-serif; font-weight: 700; text-align: center;
-  border-radius: 8px; border-bottom: none !important;
-}
-/* Dimmed backdrop behind mobile menu */
-.mobile-menu-overlay {
-  position: fixed; inset: 0; z-index: 104;
-  background: rgba(7,10,15,0.6);
-  opacity: 0; pointer-events: none;
-  transition: opacity 0.3s;
-}
-.mobile-menu-overlay.open { opacity: 1; pointer-events: auto; }
+/* mission */
+.mission .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px)}
+.mission .lede{max-width:none}
+@media(max-width:760px){.mission .wrap{grid-template-columns:1fr}}
 
-/* TICKER */
-.ticker-wrap {
-  margin-top: 81px; overflow: hidden;
-  background: rgba(0,229,204,0.06);
-  border-bottom: 1px solid var(--border-teal);
-  padding: 10px 0;
-}
-.ticker-track {
-  display: flex; gap: 0; width: max-content;
-  animation: ticker 30s linear infinite;
-}
-.ticker-track:hover { animation-play-state: paused; }
-@keyframes ticker {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-.ticker-item {
-  white-space: nowrap; padding: 0 32px;
-  font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
-  color: var(--teal); font-weight: 600;
-  display: flex; align-items: center; gap: 16px;
-}
-.ticker-item::after { content: '·'; color: rgba(0,229,204,0.3); }
+/* scale */
+.scale{background:var(--metal)}
+.scale .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.scale .head p{max-width:42ch;color:var(--mute)}
+.picker{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.picker button{font:600 15px/1 Archivo,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.picker button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stage{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:stretch}
+.fig{position:relative;min-height:420px;background:var(--bg);border-radius:4px}
+.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+.spec h3{font-size:clamp(28px,3vw,40px);margin-bottom:12px}
+.spec .use{color:var(--mute);margin-bottom:24px}
+.spec dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;border-top:1px solid var(--line);padding-top:20px}
+.spec dt{color:var(--mute);font-size:15px}
+.spec dd{margin:0;font-weight:600;white-space:nowrap}
+.spec .note{font-size:13px;color:var(--mute);margin-top:20px}
+@media(max-width:860px){.stage{grid-template-columns:1fr}.fig{min-height:360px}}
 
-/* HERO */
-.hero {
-  min-height: 100vh; display: flex; align-items: center;
-  padding: 120px 48px 80px;
-  position: relative; overflow: hidden;
-}
-.hero-bg {
-  position: absolute; inset: 0; z-index: 0;
-  background: radial-gradient(ellipse 80% 60% at 60% 40%, rgba(0,229,204,0.07) 0%, transparent 60%),
-              radial-gradient(ellipse 50% 50% at 20% 80%, rgba(201,168,76,0.05) 0%, transparent 50%);
-}
-.hero-grid-lines {
-  position: absolute; inset: 0; z-index: 0;
-  background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-  background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
-}
-.hero-inner { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; width: 100%; }
-.hero-badges {
-  display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px;
-}
-.badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 6px 14px; border-radius: 100px;
-  font-size: 12px; font-weight: 600; letter-spacing: 0.5px;
-}
-.badge-gold { background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.3); color: var(--gold); }
-.badge-teal { background: rgba(0,229,204,0.1); border: 1px solid var(--border-teal); color: var(--teal); }
-.hero h1 {
-  font-family: 'Syne', sans-serif;
-  font-size: clamp(52px, 7vw, 100px);
-  font-weight: 800; letter-spacing: -3px; line-height: 0.95;
-  margin-bottom: 28px;
-}
-.hero h1 em { font-style: normal; color: var(--teal); }
-.hero-sub {
-  font-size: clamp(16px, 2vw, 20px); color: var(--muted);
-  max-width: 560px; line-height: 1.65; margin-bottom: 40px;
-  font-weight: 300;
-}
-.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 64px; }
-.btn-primary {
-  display: inline-flex; align-items: center; gap: 10px;
-  background: var(--teal); color: #070a0f;
-  padding: 16px 28px; border-radius: 10px;
-  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 15px;
-  text-decoration: none; transition: all 0.2s;
-}
-.btn-primary:hover { background: var(--teal-dim); transform: translateY(-1px); }
-.btn-secondary {
-  display: inline-flex; align-items: center; gap: 10px;
-  background: transparent; color: var(--white);
-  padding: 16px 28px; border-radius: 10px;
-  border: 1px solid var(--border);
-  font-family: 'Syne', sans-serif; font-weight: 600; font-size: 15px;
-  text-decoration: none; transition: all 0.2s;
-}
-.btn-secondary:hover { border-color: rgba(255,255,255,0.25); transform: translateY(-1px); }
-.hero-stats {
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  gap: 1px; background: var(--border);
-  border: 1px solid var(--border); border-radius: 16px;
-  overflow: hidden; max-width: 700px;
-}
-.hero-stat {
-  background: var(--deep); padding: 20px 24px;
-  display: flex; flex-direction: column; gap: 4px;
-}
-.hero-stat-val {
-  font-family: 'Syne', sans-serif; font-size: 26px;
-  font-weight: 800; color: var(--teal); letter-spacing: -1px; line-height: 1;
-}
-.hero-stat-label { font-size: 11px; color: var(--muted); line-height: 1.3; }
+/* field */
+.field .head{max-width:46ch;margin-bottom:40px}
+.field .head p{margin-top:16px;color:var(--mute)}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(120px,14vw,190px);gap:10px}
+.ph{position:relative;background:var(--metal);border-radius:3px;overflow:hidden;display:flex;align-items:flex-end;padding:14px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph svg{position:absolute;right:14px;top:14px;width:34px;opacity:.35}
+.ph span{position:relative;z-index:1;font-size:14px;line-height:1.3;max-width:24ch;background:var(--bg);padding:6px 9px;border-radius:2px}
+.a{grid-column:span 3;grid-row:span 2}.b{grid-column:span 3}.c{grid-column:span 2}.d{grid-column:span 1}.e{grid-column:span 2}.f{grid-column:span 2}.g{grid-column:span 2}
+.phnote{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:700px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.a{grid-column:span 2}.b{grid-column:span 2}.c,.d,.e,.f{grid-column:span 1}.g{grid-column:span 2}}
 
-/* SECTION COMMONS */
-section { padding: 120px 48px; }
-.container { max-width: 1200px; margin: 0 auto; }
-.section-label {
-  font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
-  color: var(--teal); font-weight: 700; margin-bottom: 16px;
-}
-.section-title {
-  font-family: 'Syne', sans-serif;
-  font-size: clamp(36px, 5vw, 60px);
-  font-weight: 800; letter-spacing: -2px; line-height: 1.0;
-  margin-bottom: 20px;
-}
-.section-title em { font-style: normal; color: var(--teal); }
-.section-title .dim { color: var(--muted); }
-.section-desc {
-  font-size: 18px; color: var(--muted); max-width: 640px;
-  line-height: 1.7; font-weight: 300; margin-bottom: 56px;
-}
+/* number */
+.num .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;border-top:2px solid var(--ink);padding-top:28px}
+.big{font-weight:800;font-variation-settings:"wdth" 125;font-size:clamp(96px,17vw,240px);line-height:.85;letter-spacing:-.03em}
+.big small{font-size:.32em;letter-spacing:0;margin-left:.1em}
+.num p{font-size:clamp(20px,2vw,26px);line-height:1.4;max-width:26ch}
+@media(max-width:760px){.num .wrap{grid-template-columns:1fr}}
 
-/* REVEAL ANIMATION */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+/* air */
+.air{background:var(--ink);color:var(--bg)}
+.air .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.air .meta{font-size:15px;opacity:.75;margin-bottom:18px}
+.air .body{margin-top:24px;opacity:.85;max-width:44ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;align-content:start}
+.steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:22px 0;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}
+.steps b{font-size:40px;font-weight:800;line-height:1;color:var(--cyan)}
+.steps strong{display:block;font-size:20px}
+.steps span{opacity:.75;font-size:15px}
+.air .btn{background:var(--bg);color:var(--ink);margin-top:28px}
+@media(max-width:820px){.air .wrap{grid-template-columns:1fr}}
 
-/* TRACTION — NEW */
-#traction { background: var(--deep); padding: 0; }
-.traction-inner { max-width: 1200px; margin: 0 auto; padding: 120px 48px; }
-.traction-top {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
-  align-items: start; margin-bottom: 64px;
-}
-.traction-numbers {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
-  margin-top: 40px;
-}
-.traction-num-card {
-  background: rgba(255,255,255,0.03); border: 1px solid var(--border);
-  border-radius: 16px; padding: 28px 24px;
-}
-.traction-num-card .big {
-  font-family: 'Syne', sans-serif; font-size: 48px; font-weight: 800;
-  letter-spacing: -2px; line-height: 1; color: var(--teal); margin-bottom: 6px;
-}
-.traction-num-card .big.gold { color: var(--gold); }
-.traction-num-card .label { font-size: 13px; color: var(--muted); line-height: 1.4; }
-.traction-right { display: flex; flex-direction: column; gap: 16px; padding-top: 16px; }
-.award-block {
-  background: rgba(201,168,76,0.06); border: 1px solid rgba(201,168,76,0.2);
-  border-radius: 16px; padding: 28px 32px;
-  display: flex; gap: 20px; align-items: flex-start;
-}
-.award-icon { font-size: 32px; flex-shrink: 0; }
-.award-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 16px; margin-bottom: 6px; color: var(--gold); }
-.award-desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
-.country-bar {
-  background: rgba(0,229,204,0.04); border: 1px solid var(--border-teal);
-  border-radius: 16px; padding: 28px 32px;
-}
-.country-bar-title { font-size: 13px; color: var(--teal); letter-spacing: 2px; text-transform: uppercase; font-weight: 700; margin-bottom: 16px; }
-.country-flags { display: flex; flex-wrap: wrap; gap: 8px; }
-.flag-chip {
-  display: flex; align-items: center; gap: 6px;
-  background: rgba(255,255,255,0.04); border: 1px solid var(--border);
-  border-radius: 8px; padding: 6px 12px;
-  font-size: 13px; color: var(--muted);
-}
-.flag-chip strong { color: var(--white); }
-.traction-quote {
-  border-top: 1px solid var(--border); padding-top: 48px; text-align: center;
-}
-.traction-quote blockquote {
-  font-family: 'Syne', sans-serif; font-size: clamp(18px, 2.5vw, 26px);
-  font-weight: 700; letter-spacing: -0.5px; line-height: 1.3;
-  color: var(--white); max-width: 700px; margin: 0 auto 16px;
-}
-.traction-quote blockquote em { font-style: normal; color: var(--teal); }
-.traction-quote cite { font-size: 13px; color: var(--muted); font-style: normal; }
+/* paths */
+.paths .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--line)}
+.path{padding:28px 28px 28px 0;text-decoration:none;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line)}
+.path+.path{padding-left:28px}
+.path:last-child{border-right:0}
+.path p{color:var(--mute);font-size:16px}
+.path em{font-style:normal;font-weight:600;margin-top:auto;text-decoration:underline;text-underline-offset:5px}
+.path:hover h3{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:760px){.paths .grid{grid-template-columns:1fr}.path,.path+.path{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}}
 
-/* WHY */
-#why { }
-.why-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
-}
-.why-card {
-  background: var(--card); border: 1px solid var(--border);
-  border-radius: 20px; padding: 36px 32px;
-  transition: border-color 0.3s, transform 0.3s;
-}
-.why-card:hover { border-color: var(--border-teal); transform: translateY(-4px); }
-.why-icon { font-size: 28px; margin-bottom: 16px; }
-.why-title { font-family: 'Syne', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 10px; }
-.why-desc { font-size: 14px; color: var(--muted); line-height: 1.7; }
+/* contact */
+.contact{background:var(--field);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.contact .lines{margin-top:28px;display:grid;gap:6px;font-size:18px}
+.contact .lines a{text-underline-offset:5px}
+form{display:grid;gap:14px}
+label{font-size:14px;display:grid;gap:6px;color:#dbe8f7}
+input,textarea,select{font:16px/1.4 Archivo,sans-serif;padding:13px 14px;border-radius:3px;border:0;background:#fff;color:#0d1b2e;width:100%}
+textarea{min-height:120px;resize:vertical}
+.contact .btn{background:#fff;color:#0d1b2e;justify-self:start}
+.sent{font-size:15px;color:#fff;min-height:1.5em}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
 
-/* HOW IT WORKS */
-#how { background: var(--deep); padding: 0; }
-.how-inner { max-width: 1200px; margin: 0 auto; padding: 120px 48px; }
-.steps { display: flex; flex-direction: column; gap: 0; position: relative; }
-.steps::before {
-  content: ''; position: absolute; left: 28px; top: 0; bottom: 0;
-  width: 1px; background: linear-gradient(to bottom, transparent, var(--teal-dim), transparent);
-}
-.step { display: grid; grid-template-columns: 60px 1fr; gap: 32px; padding: 32px 0; align-items: start; }
-.step-num {
-  width: 56px; height: 56px; border-radius: 50%;
-  background: var(--deep); border: 2px solid var(--border-teal);
-  display: flex; align-items: center; justify-content: center;
-  font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 800;
-  color: var(--teal); flex-shrink: 0; position: relative; z-index: 1;
-}
-.step-content h4 { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 8px; padding-top: 14px; }
-.step-content p { font-size: 15px; color: var(--muted); line-height: 1.7; max-width: 600px; }
+footer{padding:40px max(5vw,20px) 56px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* PRODUCTS */
-#products { }
-.product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.product-card {
-  background: var(--card); border: 1px solid var(--border);
-  border-radius: 24px; overflow: hidden;
-  display: flex; flex-direction: column; transition: transform 0.3s, border-color 0.3s;
-}
-.product-card:hover { transform: translateY(-6px); border-color: var(--border-teal); }
-.product-card.featured { border-color: var(--border-teal); }
-.product-header {
-  padding: 36px 32px 24px; position: relative;
-}
-.product-tag {
-  display: inline-block; font-size: 11px; letter-spacing: 2px;
-  text-transform: uppercase; font-weight: 700; margin-bottom: 20px;
-  color: var(--muted);
-}
-.product-tag.featured-tag { color: var(--teal); }
-.product-icon { font-size: 40px; margin-bottom: 16px; display: block; }
-.product-name { font-family: 'Syne', sans-serif; font-size: 32px; font-weight: 800; letter-spacing: -1px; margin-bottom: 4px; }
-.product-role { font-size: 14px; color: var(--muted); }
-.product-specs { padding: 0 32px 24px; flex: 1; }
-.spec-row {
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 10px 0; border-bottom: 1px solid var(--border);
-  font-size: 14px;
-}
-.spec-row:last-child { border-bottom: none; }
-.spec-key { color: var(--muted); }
-.spec-val { font-weight: 500; }
-.product-footer { padding: 24px 32px 32px; }
-.product-cta {
-  display: flex; align-items: center; justify-content: center; gap: 8px;
-  width: 100%; padding: 14px; border-radius: 10px;
-  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 14px;
-  text-decoration: none; transition: all 0.2s;
-  background: var(--card); border: 1px solid var(--border); color: var(--white);
-}
-.product-cta:hover { border-color: var(--teal); color: var(--teal); }
-.product-card.featured .product-cta {
-  background: var(--teal); color: #070a0f; border-color: var(--teal);
-}
-.product-card.featured .product-cta:hover { background: var(--teal-dim); }
-.most-popular {
-  position: absolute; top: 24px; right: 24px;
-  background: var(--teal); color: #070a0f;
-  font-size: 10px; font-weight: 800; letter-spacing: 1.5px;
-  text-transform: uppercase; padding: 4px 10px; border-radius: 100px;
-}
 
-/* PLATFORM SCALE */
-#platform { background: var(--deep); padding: 0; }
-.platform-inner { max-width: 1200px; margin: 0 auto; padding: 120px 48px; }
-.scale-row {
-  display: flex; align-items: flex-end; gap: 16px;
-  margin-bottom: 56px; overflow-x: auto; padding-bottom: 16px;
-}
-.scale-item { display: flex; flex-direction: column; align-items: center; gap: 8px; flex-shrink: 0; }
-.scale-bar {
-  background: linear-gradient(to top, var(--teal-dim), rgba(0,229,204,0.2));
-  border-radius: 6px 6px 0 0; width: 64px;
-  border: 1px solid var(--border-teal); border-bottom: none;
-}
-.scale-label { font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700; color: var(--teal); }
-.scale-sub { font-size: 11px; color: var(--muted); text-align: center; }
-.scale-item.highlight .scale-bar { background: linear-gradient(to top, var(--teal), rgba(0,229,204,0.5)); }
-.scale-item.highlight .scale-label { color: var(--white); }
-.platform-note {
-  background: rgba(0,229,204,0.04); border: 1px solid var(--border-teal);
-  border-radius: 16px; padding: 32px 40px;
-  display: flex; gap: 24px; align-items: flex-start;
-}
-.platform-note-icon { font-size: 28px; flex-shrink: 0; }
-.platform-note-text p { font-size: 15px; color: var(--muted); line-height: 1.7; }
-.platform-note-text strong { color: var(--white); }
-
-/* CLIMATE CRISIS SECTION — NEW */
-#climate { padding: 0; }
-.climate-inner { max-width: 100%; }
-.climate-hero {
-  background: linear-gradient(135deg, rgba(15,5,5,1) 0%, rgba(7,10,15,1) 100%);
-  padding: 100px 48px;
-  position: relative; overflow: hidden;
-}
-.climate-hero::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse 60% 70% at 70% 50%, rgba(255,60,60,0.08), transparent);
-}
-.climate-hero-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
-.climate-event-tag {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: rgba(255,77,77,0.1); border: 1px solid rgba(255,77,77,0.25);
-  border-radius: 100px; padding: 6px 16px;
-  font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
-  font-weight: 700; color: rgba(255,130,130,0.9); margin-bottom: 28px;
-}
-.climate-event-dot {
-  width: 6px; height: 6px; background: rgba(255,100,100,0.9);
-  border-radius: 50%; animation: pulse 1.5s ease-in-out infinite;
-}
-.climate-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
-}
-.climate-headline {
-  font-family: 'Syne', sans-serif;
-  font-size: clamp(32px, 4.5vw, 54px);
-  font-weight: 800; letter-spacing: -2px; line-height: 1.05; margin-bottom: 20px;
-}
-.climate-headline em { font-style: normal; color: rgba(255,120,120,0.9); }
-.climate-body { font-size: 15px; color: var(--muted); line-height: 1.8; margin-bottom: 28px; }
-.climate-stats { display: flex; flex-direction: column; gap: 12px; }
-.climate-stat {
-  background: rgba(0,0,0,0.5); border-radius: 12px; padding: 20px 24px;
-  border-left: 3px solid rgba(255,100,100,0.5);
-  display: flex; justify-content: space-between; align-items: center;
-}
-.climate-stat-val {
-  font-family: 'Syne', sans-serif; font-size: 28px; font-weight: 800;
-  color: rgba(255,120,120,0.9); letter-spacing: -1px;
-}
-.climate-stat-label { font-size: 13px; color: var(--muted); text-align: right; max-width: 180px; line-height: 1.4; }
-
-/* CLIMATE GAP */
-.climate-gap { max-width: 1200px; margin: 0 auto; padding: 64px 48px; }
-.gap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 48px; }
-.gap-card {
-  border-radius: 20px; padding: 36px 32px;
-}
-.gap-card.bad {
-  background: rgba(255,60,60,0.04); border: 1px solid rgba(255,80,80,0.15);
-}
-.gap-card.good {
-  background: rgba(0,229,204,0.04); border: 1px solid var(--border-teal);
-}
-.gap-card-title {
-  font-family: 'Syne', sans-serif; font-size: 17px; font-weight: 700;
-  margin-bottom: 20px; display: flex; align-items: center; gap: 10px;
-}
-.gap-card.bad .gap-card-title { color: rgba(255,120,120,0.8); }
-.gap-card.good .gap-card-title { color: var(--teal); }
-.gap-list { display: flex; flex-direction: column; gap: 12px; }
-.gap-item { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--muted); line-height: 1.6; }
-.gap-item-icon { flex-shrink: 0; margin-top: 2px; }
-.gap-card.bad .gap-item-icon { color: rgba(255,100,100,0.6); }
-.gap-card.good .gap-item-icon { color: var(--teal); }
-
-/* CLIMATE THESIS BOX */
-.climate-thesis {
-  background: linear-gradient(135deg, rgba(0,229,204,0.05), rgba(201,168,76,0.05));
-  border: 1px solid var(--border); border-radius: 24px;
-  padding: 64px 56px; text-align: center;
-  position: relative; overflow: hidden; margin-bottom: 48px;
-}
-.climate-thesis::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse 60% 80% at 50% 50%, rgba(0,229,204,0.04), transparent);
-}
-.climate-thesis blockquote {
-  font-family: 'Syne', sans-serif;
-  font-size: clamp(20px, 3vw, 32px); font-weight: 800;
-  letter-spacing: -1px; line-height: 1.2;
-  color: var(--white); max-width: 700px; margin: 0 auto 32px;
-  position: relative; z-index: 1;
-}
-.climate-thesis blockquote em { font-style: normal; color: var(--teal); }
-.cost-compare {
-  display: inline-flex; gap: 48px; flex-wrap: wrap;
-  justify-content: center; position: relative; z-index: 1;
-}
-.cost-item { text-align: center; }
-.cost-val {
-  font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800;
-  letter-spacing: -1px; color: var(--teal);
-}
-.cost-val.gold { color: var(--gold); }
-.cost-desc { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
-
-/* IR CTA — NEW */
-.ir-cta-wrap { max-width: 1200px; margin: 0 auto; padding: 0 48px 100px; }
-.ir-cta {
-  background: linear-gradient(135deg, rgba(0,229,204,0.07), rgba(201,168,76,0.04));
-  border: 1px solid rgba(0,229,204,0.2); border-radius: 24px;
-  padding: 56px 64px;
-  display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center;
-}
-.ir-cta-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--teal); font-weight: 700; margin-bottom: 14px; }
-.ir-cta h3 {
-  font-family: 'Syne', sans-serif; font-size: clamp(22px, 3vw, 32px);
-  font-weight: 800; letter-spacing: -1px; line-height: 1.2; margin-bottom: 14px;
-}
-.ir-cta h3 em { font-style: normal; color: var(--teal); }
-.ir-cta p { font-size: 15px; color: var(--muted); line-height: 1.7; max-width: 520px; margin-bottom: 24px; }
-.ir-checklist { display: flex; gap: 20px; flex-wrap: wrap; }
-.ir-check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
-.ir-check span { color: var(--teal); font-size: 16px; }
-.ir-buttons { display: flex; flex-direction: column; gap: 12px; min-width: 200px; }
-.btn-ir-primary {
-  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  background: var(--teal); color: #070a0f;
-  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 15px;
-  padding: 18px 32px; border-radius: 12px;
-  text-decoration: none; transition: all 0.2s; white-space: nowrap;
-}
-.btn-ir-primary:hover { background: var(--teal-dim); }
-.btn-ir-secondary {
-  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  background: transparent; color: var(--white);
-  font-family: 'Syne', sans-serif; font-weight: 600; font-size: 14px;
-  padding: 14px 28px; border-radius: 12px; border: 1px solid var(--border);
-  text-decoration: none; transition: all 0.2s; white-space: nowrap;
-}
-.btn-ir-secondary:hover { border-color: rgba(255,255,255,0.25); }
-
-/* CES 2027 */
-#ces2027 { background: var(--deep); }
-.ces-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-.ces-visual {
-  background: linear-gradient(135deg, rgba(0,229,204,0.06), rgba(0,229,204,0.02));
-  border: 1px solid var(--border-teal); border-radius: 24px;
-  padding: 56px 48px; text-align: center;
-}
-.ces-steps { display: flex; flex-direction: column; gap: 20px; margin-top: 40px; }
-.ces-step {
-  display: flex; gap: 16px; align-items: flex-start;
-  background: rgba(255,255,255,0.02); border: 1px solid var(--border);
-  border-radius: 12px; padding: 18px 20px;
-}
-.ces-step-icon { font-size: 22px; flex-shrink: 0; }
-.ces-step-label { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--teal); font-weight: 700; margin-bottom: 4px; }
-.ces-step-text { font-size: 14px; color: var(--muted); }
-.ces-photo {
-  display: block; width: 100%; margin: 20px 0 10px;
-  border-radius: 16px; overflow: hidden;
-  border: 1px solid var(--border-teal);
-  cursor: zoom-in; transition: transform 0.3s, box-shadow 0.3s;
-}
-.ces-photo img { display: block; width: 100%; height: auto; }
-.ces-photo:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(0,229,204,0.12); }
-.ces-photo-hint {
-  font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
-  color: var(--teal); margin-bottom: 20px; opacity: 0.85;
-}
-
-/* CES sequence lightbox */
-.seq-lightbox {
-  position: fixed; inset: 0; z-index: 3000;
-  background: rgba(7,10,15,0.94);
-  display: none; justify-content: center; align-items: flex-start;
-  padding: 56px 20px 40px; overflow-y: auto;
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-}
-.seq-lightbox.open { display: flex; }
-.seq-lightbox-inner { max-width: 620px; width: 100%; }
-.seq-lightbox-inner img {
-  width: 100%; display: block;
-  border-radius: 16px; border: 1px solid var(--border-teal);
-}
-.seq-lightbox-caption {
-  text-align: center; font-size: 12px; letter-spacing: 1.5px;
-  text-transform: uppercase; color: var(--muted); margin-top: 16px;
-}
-.seq-close {
-  position: fixed; top: 18px; right: 22px; z-index: 3001;
-  width: 44px; height: 44px; border-radius: 50%;
-  background: rgba(255,255,255,0.06); border: 1px solid var(--border);
-  color: var(--white); font-size: 20px; line-height: 1;
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; transition: all 0.2s;
-}
-.seq-close:hover { background: rgba(0,229,204,0.15); border-color: var(--border-teal); }
-
-/* MOVEMENT */
-#movement { }
-.movement-intro {
-  max-width: 700px; margin-bottom: 64px;
-  font-size: 20px; color: var(--muted); line-height: 1.7; font-weight: 300;
-}
-.movement-intro strong { color: var(--white); font-weight: 500; }
-.movement-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 64px; }
-.movement-card {
-  background: var(--card); border: 1px solid var(--border);
-  border-radius: 20px; padding: 36px 32px;
-  transition: border-color 0.3s;
-}
-.movement-card:hover { border-color: var(--border-teal); }
-.movement-icon { font-size: 28px; margin-bottom: 16px; }
-.movement-title { font-family: 'Syne', sans-serif; font-size: 17px; font-weight: 700; margin-bottom: 10px; }
-.movement-desc { font-size: 14px; color: var(--muted); line-height: 1.7; }
-.mission-box {
-  background: var(--deep); border: 1px solid var(--border);
-  border-radius: 20px; padding: 56px;
-  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px;
-}
-.mission-item-icon { font-size: 24px; margin-bottom: 14px; }
-.mission-item-title { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 700; margin-bottom: 10px; }
-.mission-item-desc { font-size: 14px; color: var(--muted); line-height: 1.7; }
-
-/* CONTACT */
-#contact { background: var(--deep); }
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-.contact-info { display: flex; flex-direction: column; gap: 24px; }
-.contact-item {
-  display: flex; gap: 16px; align-items: flex-start;
-  padding: 20px; background: var(--card); border: 1px solid var(--border);
-  border-radius: 12px;
-}
-.contact-item-icon { font-size: 20px; flex-shrink: 0; padding-top: 2px; }
-.contact-item-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); font-weight: 700; margin-bottom: 4px; }
-.contact-item-val { font-size: 15px; color: var(--white); }
-.contact-item-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
-.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
-.form-label { font-size: 13px; color: var(--muted); font-weight: 500; }
-.form-input, .form-select, .form-textarea {
-  background: rgba(255,255,255,0.04); border: 1px solid var(--border);
-  border-radius: 10px; padding: 14px 16px;
-  color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 15px;
-  transition: border-color 0.2s; outline: none; width: 100%;
-}
-.form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--teal); }
-.form-select { cursor: pointer; }
-.form-select option { background: var(--deep); color: #ffffff; }
-.form-textarea { resize: vertical; min-height: 120px; }
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.form-submit {
-  width: 100%; padding: 16px; background: var(--teal); color: #070a0f;
-  border: none; border-radius: 10px; cursor: pointer;
-  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 16px;
-  transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 8px;
-}
-.form-submit:hover { background: var(--teal-dim); }
-.form-note { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
-
-/* FOOTER */
-footer {
-  background: var(--black); border-top: 1px solid var(--border);
-  padding: 64px 48px 32px;
-}
-.footer-inner { max-width: 1200px; margin: 0 auto; }
-.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
-.footer-brand { }
-.footer-logo {
-  font-family: 'Syne', sans-serif; font-weight: 800; font-size: 22px;
-  color: var(--white); margin-bottom: 12px; display: flex; align-items: center; gap: 10px;
-}
-.footer-tagline { font-size: 14px; color: var(--muted); line-height: 1.6; max-width: 260px; margin-bottom: 16px; }
-.footer-awards { display: flex; gap: 8px; flex-wrap: wrap; }
-.footer-award-badge {
-  font-size: 11px; padding: 4px 10px; border-radius: 100px;
-  background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.25); color: var(--gold);
-}
-.footer-col-title {
-  font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700;
-  color: var(--white); margin-bottom: 16px; letter-spacing: 0.5px;
-}
-.footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.footer-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--white); }
-.footer-bottom {
-  border-top: 1px solid var(--border); padding-top: 24px;
-  display: flex; justify-content: space-between; align-items: center;
-  font-size: 13px; color: var(--muted);
-}
-.footer-bottom a { color: var(--muted); text-decoration: none; }
-.footer-bottom a:hover { color: var(--white); }
-
-/* RESPONSIVE */
-@media (max-width: 1180px) and (min-width: 769px) {
-  .nav-region { display: none; }
-}
-@media (max-width: 1024px) {
-  .traction-top { grid-template-columns: 1fr; gap: 40px; }
-  .climate-grid { grid-template-columns: 1fr; }
-  .ces-grid { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .footer-top { grid-template-columns: 1fr 1fr; }
-  .mission-box { grid-template-columns: 1fr; gap: 32px; }
-}
-
-@media (max-width: 768px) {
-  nav { padding: 14px 20px; }
-  .nav-links { display: none; }
-  .nav-cta { display: none; }
-  .nav-region { display: none; }
-  .nav-burger { display: flex; }
-
-  .hero {
-    padding: 90px 20px 60px;
-    width: 100%;
-    box-sizing: border-box;
-    overflow: hidden;
-  }
-  .hero h1 {
-    font-size: clamp(34px, 10vw, 52px);
-    letter-spacing: -1px;
-    line-height: 1.05;
-    word-break: keep-all;
-  }
-  .hero-content { width: 100%; box-sizing: border-box; }
-  .hero-sub { font-size: 15px; max-width: 100%; }
-  .hero-badges { flex-wrap: wrap; gap: 8px; }
-  .hero-actions { flex-direction: column; gap: 12px; }
-  .hero-actions a {
-    width: 100%;
-    text-align: center;
-    justify-content: center;
-    box-sizing: border-box;
-  }
-  .hero-stats {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    width: 100%;
-    gap: 1px;
-  }
-
-  section { padding: 64px 20px; box-sizing: border-box; }
-  .section-inner { padding: 64px 20px; box-sizing: border-box; }
-  .investment-inner, .contact-inner { padding: 64px 20px; box-sizing: border-box; }
-  .traction-inner { padding: 64px 20px; box-sizing: border-box; }
-  .traction-top { grid-template-columns: 1fr; gap: 32px; }
-  .traction-numbers { grid-template-columns: 1fr 1fr; }
-  .traction-big { font-size: clamp(44px, 13vw, 80px) !important; }
-  .section-title { font-size: clamp(24px, 8vw, 44px) !important; }
-  .traction-hero { flex-direction: column; gap: 20px; padding: 28px 20px; }
-
-  .why-grid { grid-template-columns: 1fr; }
-  .product-grid { grid-template-columns: 1fr; }
-  .gap-grid { grid-template-columns: 1fr; }
-  .movement-grid { grid-template-columns: 1fr; }
-  .climate-grid { grid-template-columns: 1fr; }
-  .ces-grid { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; gap: 40px; }
-  .mission-box { grid-template-columns: 1fr; gap: 24px; }
-  .footer-top { grid-template-columns: 1fr; }
-  .traction-grid { grid-template-columns: 1fr 1fr; }
-  .form-row { grid-template-columns: 1fr; }
-  .team-grid { grid-template-columns: 1fr; }
-  .ir-deck-cta-grid { grid-template-columns: 1fr !important; }
-
-  .ir-cta { grid-template-columns: 1fr; }
-  .ir-buttons { flex-direction: column; }
-  .ir-cta-wrap { padding: 0 20px 64px; }
-  .climate-hero { padding: 64px 20px; }
-  .climate-gap { padding: 36px 20px; }
-
-  footer { flex-direction: column; gap: 24px; text-align: center; }
-}
-
-@media (max-width: 480px) {
-  nav { padding: 12px 16px; }
-  .nav-logo { font-size: 16px; }
-  .hero h1 { font-size: clamp(30px, 9vw, 44px); }
-  .hero-stats { grid-template-columns: 1fr 1fr; }
-  .traction-numbers { grid-template-columns: 1fr; }
-  .badge { font-size: 11px; padding: 5px 10px; }
-}
+p,li,dd,span{word-break:keep-all}
+.en-sub{display:block;font-family:Archivo,sans-serif;font-size:15px;color:var(--mute);margin-top:10px}
+.hero .en-sub{color:#cfe0f3;font-size:clamp(16px,1.6vw,20px);margin-top:14px}
+.facts2{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts2 div{padding:22px 24px 22px 0;border-bottom:1px solid var(--line)}
+.facts2 h3{font-size:19px;margin-bottom:8px}
+.facts2 p{font-size:15px;color:var(--mute)}
+.facts2 b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.facts2{grid-template-columns:1fr}}
+.rec .list{margin-top:40px;border-top:1px solid var(--line)}
+.rec .row{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) auto;gap:24px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.rec .yr{color:var(--mute);font-size:15px}
+.rec .row h3{font-size:22px}
+.rec .row p{color:var(--mute);font-size:15px;margin-top:4px}
+.rec .go{font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:5px}
+.rec a.row:hover h3{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:700px){.rec .row{grid-template-columns:1fr;gap:6px}}
+.doc{background:var(--field);color:#fff}
+.doc .wrap{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.doc p{color:#dbe8f7;max-width:46ch;margin-top:16px}
+.doc .btn{background:#fff;color:#0d1b2e}
+.region{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.region a{font:600 14px Archivo,sans-serif;min-height:40px;min-width:44px;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 10px}
+.region a[aria-current]{background:var(--ink);color:var(--bg)}
+.region.sites{margin-left:-14px}
+@media(max-width:820px){.top .btn{display:none}.region{margin-left:auto}.region.sites{display:none}}
 </style>
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <a href="#" class="nav-logo">
-    <span class="nav-logo-dot"></span>
-    GeoWind
-  </a>
-  <ul class="nav-links">
-    <li><a href="#traction">Traction</a></li>
-    <li><a href="#why">Why GeoWind</a></li>
-    <li><a href="#products">Products</a></li>
-    <li><a href="#climate">Climate Data</a></li>
-    <li><a href="#ces2027">CES 2027</a></li>
-    <li><a href="https://movement.geowind.kr">Movement</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div class="nav-region" aria-label="GeoWind regional sites">
-    <a href="https://geowind.kr" aria-current="page" hreflang="en" title="GeoWind Global / Korea">KR</a>
-    <a href="https://geowind.us" hreflang="en-US" title="GeoWind USA">US</a>
-    <a href="https://geowind.ca" hreflang="en-CA" title="GeoWind Canada (English / Français)">CA</a>
-  </div>
-  <a href="https://ir.geowind.kr" class="nav-cta">Investor IR →</a>
-  <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-<!-- Mobile menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#traction">Traction</a>
-  <a href="#why">Why GeoWind</a>
-  <a href="#products">Products</a>
-  <a href="#climate">Climate Data</a>
-  <a href="#ces2027">CES 2027</a>
-  <a href="https://movement.geowind.kr">Movement</a>
-  <a href="#contact">Contact</a>
-  <div class="mobile-region" aria-label="GeoWind regional sites">
-    <span>Region</span>
-    <a href="https://geowind.kr" aria-current="page" hreflang="en">KR</a>
-    <a href="https://geowind.us" hreflang="en-US">US</a>
-    <a href="https://geowind.ca" hreflang="en-CA">CA</a>
-    <a href="https://geowind.ca/fr/" hreflang="fr-CA">FR</a>
-  </div>
-  <a href="https://ir.geowind.kr" class="mobile-menu-cta">Investor IR →</a>
-</div>
-<div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
-
-<!-- TICKER -->
-<div class="ticker-wrap">
-  <div class="ticker-track">
-    <span class="ticker-item">CES 2026 Innovation Awards Honoree</span>
-    <span class="ticker-item">iF Design Award 2026</span>
-    <span class="ticker-item" id="gw-ticker-1"></span>
-    <span class="ticker-item" id="gw-ticker-countries-1"></span>
-    <span class="ticker-item">$0 Marketing Spend</span>
-    <span class="ticker-item">PCT/KR2023/019844</span>
-    <span class="ticker-item">12 Enterprise Conversations</span>
-    <span class="ticker-item">Raising $1M SAFE · $10M Valuation</span>
-    <span class="ticker-item">CES 2026 Innovation Awards Honoree</span>
-    <span class="ticker-item">iF Design Award 2026</span>
-    <span class="ticker-item" id="gw-ticker-2"></span>
-    <span class="ticker-item" id="gw-ticker-countries-2"></span>
-    <span class="ticker-item">$0 Marketing Spend</span>
-    <span class="ticker-item">PCT/KR2023/019844</span>
-    <span class="ticker-item">12 Enterprise Conversations</span>
-    <span class="ticker-item">Raising $1M SAFE · $10M Valuation</span>
-  </div>
-</div>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid-lines"></div>
-  <div class="hero-inner">
-    <div class="hero-badges reveal">
-      <a class="badge badge-gold" href="https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/" target="_blank" rel="noopener" style="text-decoration:none">🏆 CES 2026 Innovation Awards Honoree</a>
-      <a class="badge badge-gold" href="https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799" target="_blank" rel="noopener" style="text-decoration:none">🎨 iF Design Award 2026</a>
-      <a class="badge badge-teal" href="https://patents.google.com/patent/WO2024195964A1/en" target="_blank" rel="noopener" style="text-decoration:none">PCT/KR2023/019844</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="GeoWind"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20 3 35 12v16L20 37 5 28V12Z"/><path d="M20 3 12 17h16ZM12 17 5 28M28 17l7 11M12 17l8 20 8-20"/></g></svg>GeoWind</a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#about">소개</a>
+      <a href="#shape">기술</a>
+      <a href="#field">현장</a>
+      <a href="#awards">수상·논문</a>
+      <a href="tech-kor">기술 문서</a>
+    </nav>
+    <div class="region" aria-label="언어 선택">
+      <a href="./" aria-current="page" hreflang="ko" lang="ko">한국어</a>
+      <a href="en/" hreflang="en" lang="en">EN</a>
     </div>
-    <h1 class="reveal">Wind Energy<br><em>Reimagined</em><br>for Cities.</h1>
-    <p class="reveal" style="font-family:'Syne',sans-serif;font-size:clamp(13px,1.4vw,16px);font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;margin-top:-8px;">The World's First Icosahedron Wind Turbine</p>
-    <p class="hero-sub reveal">The world's first icosahedron-frame vertical-axis wind turbine. Clean power + real-time climate intelligence — for urban rooftops, ports, and campuses.</p>
-    <div class="hero-actions reveal">
-      <a href="https://schemes.geowind.kr" target="_blank" class="btn-primary">Download Design Files →</a>
-      <a href="#products" class="btn-secondary">Build a Prototype</a>
-      <a href="https://movement.geowind.kr" target="_blank" class="btn-secondary">Join as Partner</a>
-      <a href="mailto:info@geowind.kr?subject=Commercial%20License%20Request" class="btn-secondary">Request Commercial License</a>
+    <div class="region sites" aria-label="GeoWind 국가별 사이트">
+      <a href="https://geowind.kr" hreflang="en">KR</a>
+      <a href="https://geowind.us" hreflang="en-US">US</a>
+      <a href="https://geowind.ca" hreflang="en-CA">CA</a>
     </div>
-    <div class="hero-stats reveal">
-      <div class="hero-stat">
-        <div class="hero-stat-val" id="gw-stat-inquiries">—</div>
-        <div class="hero-stat-label">Inbound inquiries, $0 marketing</div>
-        <div id="gw-unmapped-note" style="font-size: 11px; color: var(--muted); margin-top: 4px; opacity: 0.8;"></div>
+    <a class="btn" href="mailto:info@geowind.kr">문의하기</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <video id="heroVideo" title="학교 옥상에서 회전하는 GeoWind 로터" autoplay muted loop playsinline poster="images/hero-poster.jpg" aria-hidden="true">
+    <source src="images/hero-loop.mp4" type="video/mp4">
+  </video>
+  <button class="vctl" id="vctl" type="button" aria-pressed="false">영상 멈춤</button>
+  <h1 id="h1"><span>기하학이</span><span>에너지가</span><span>되는 곳.</span></h1>
+  <div class="foot">
+    <div>
+      <p>정이십면체 하나의 기하학으로 설계한 수직축 풍력 터빈입니다. 황금비(φ)로 만든 날개가 모든 방향의 바람을 받습니다.<span class="en-sub">Where Geometry Becomes Energy</span></p>
+      <div class="acts">
+        <a class="btn" href="tech-kor">기술 문서 보기</a>
+        <a class="btn ghost" href="#about">회사 소개</a>
       </div>
-      <div class="hero-stat">
-        <div class="hero-stat-val" id="gw-stat-countries">—</div>
-        <div class="hero-stat-label">Countries reached organically</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-val">$200B</div>
-        <div class="hero-stat-label">TAM by 2030 (BloombergNEF)</div>
-      </div>
-      <div class="hero-stat">
-        <div class="hero-stat-val">≤45dB</div>
-        <div class="hero-stat-label">Quieter than a library</div>
-      </div>
+    </div>
+    <div class="honors">
+      <span><a href="https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/" target="_blank" rel="noopener" style="color:inherit;text-underline-offset:4px">CES 2026 Innovation Awards Honoree</a></span>
+      <span><a href="https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799" target="_blank" rel="noopener" style="color:inherit;text-underline-offset:4px">iF Design Award 2026 Winner</a></span>
+      <span><a href="https://patents.google.com/patent/WO2024195964A1/en" target="_blank" rel="noopener" style="color:inherit;text-underline-offset:4px">PCT/KR2023/019844</a> · <a href="https://arxiv.org/abs/2603.00017" target="_blank" rel="noopener" style="color:inherit;text-underline-offset:4px">arXiv:2603.00017</a></span>
     </div>
   </div>
 </section>
 
-<!-- TRACTION -->
-<section id="traction">
-  <div class="traction-inner">
-    <div class="traction-top">
-      <div>
-        <div class="reveal">
-          <div class="section-label">Traction</div>
-          <h2 class="section-title">The Awards<br>Opened Doors.<br><em id="gw-title-num">—</em> People<br>Walked Through.</h2>
-          <p class="section-desc">Two global awards. Zero paid marketing. The numbers speak for themselves.</p>
-        </div>
-        <div class="traction-numbers reveal">
-          <div class="traction-num-card">
-            <div class="big" id="gw-traction-inquiries">—</div>
-            <div class="label" id="gw-traction-label">Inbound inquiries from 50+ countries · $0 marketing spend</div>
-            <div id="gw-traction-unmapped" style="font-size: 11px; color: var(--muted); margin-top: 6px; opacity: 0.8;"></div>
-          </div>
-          <div class="traction-num-card">
-            <div class="big gold">12</div>
-            <div class="label">Enterprise conversations underway, including Temasek Foundation</div>
-          </div>
-          <div class="traction-num-card">
-            <div class="big">$0</div>
-            <div class="label">Total marketing spend to generate all demand</div>
-          </div>
-          <div class="traction-num-card">
-            <div class="big gold">2</div>
-            <div class="label">Global awards validating technology & deployability</div>
-          </div>
-        </div>
-      </div>
-      <div class="traction-right reveal">
-        <div class="award-block">
-          <div class="award-icon">🏆</div>
-          <div>
-            <div class="award-title">CES 2026 Innovation Award</div>
-            <div class="award-desc">Sustainability & Energy Transition category. Generated <span id="gw-award-iq1">475</span> unsolicited inbound inquiries. The award didn't prove the technology — the <span id="gw-award-iq2">475</span> people who found us afterward did.</div>
-            <a href="https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;font-size:14px;color:var(--teal);text-decoration:none">View on CES.tech →</a>
-          </div>
-        </div>
-        <div class="award-block">
-          <div class="award-icon">🎨</div>
-          <div>
-            <div class="award-title">iF Design Award 2026</div>
-            <div class="award-desc">Urban Installation Viability recognition. Not aesthetics — de-risked deployment. iF judges confirmed city governments can approve GeoWind installations.</div>
-            <a href="https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;font-size:14px;color:var(--teal);text-decoration:none">View GW1200 on iF Design →</a>
-          </div>
-        </div>
-        <div class="country-bar">
-          <div class="country-bar-title">Top Inquiry Origins</div>
-          <div class="country-flags">
-            <div class="flag-chip">🇮🇳 <strong>87</strong> India</div>
-            <div class="flag-chip">🇺🇸 <strong>20</strong> USA</div>
-            <div class="flag-chip">🇲🇽 <strong>15</strong> Mexico</div>
-            <div class="flag-chip">🇦🇺 <strong>9</strong> Australia</div>
-            <div class="flag-chip">🇬🇧 <strong>6</strong> UK</div>
-            <div class="flag-chip">🇸🇬 <strong>4</strong> Singapore</div>
-            <div class="flag-chip">+ 24 more countries</div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="traction-quote reveal">
-      <blockquote>"The trophies sit on a shelf.<br>The pipeline they created is <em>on the cap table.</em>"</blockquote>
-      <cite>— GeoWind investor thesis, dual award analysis</cite>
+<section class="mission band" id="about" aria-labelledby="h-about">
+  <div class="wrap">
+    <h2 id="h-about" class="mute" style="font-size:20px;font-weight:600">GeoWind 소개</h2>
+    <div>
+      <p class="lede">GeoWind는 정이십면체(이코사헤드론) 기하학에서 출발한 수직축 풍력 터빈(VAWT) 스타트업입니다. 황금비로 설계한 날개가 모든 방향의 바람을 에너지로 바꿉니다.</p>
+      <p class="mute" style="margin-top:24px;max-width:56ch">도심 옥상, 해안, 오프그리드 지역에서 초속 4 m부터 발전을 시작하도록 설계했고, 각 터빈은 온도·습도·기압·풍속을 측정하는 기후 데이터 노드 역할도 합니다. 날개 배치의 수학은 arXiv 논문으로 공개했고, 공학 논문은 MDPI Designs에서 심사 중입니다.<span class="en-sub">A vertical-axis wind turbine startup whose geometry comes from the regular icosahedron. Each turbine also works as a climate sensor node.</span></p>
     </div>
   </div>
 </section>
 
-<!-- WHY GEOWIND -->
-<section id="why">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label">Why GeoWind</div>
-      <h2 class="section-title">Engineered for<br><em>the Urban Age.</em></h2>
-      <p class="section-desc">Conventional turbines were built for empty fields. GeoWind was built for everything else — rooftops, campuses, ports, and the data-hungry cities of tomorrow.</p>
+<section class="scale band" id="shape" aria-labelledby="h-shape">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-shape">하나의 기하학, 모든 크기.</h2>
+      <p>모델 번호는 정이십면체 한 변의 길이(mm)입니다. 한 변의 길이만 정하면 나머지 치수가 모두 정해집니다. 모델을 눌러 사람과 크기를 비교해 보세요.</p>
     </div>
-    <div class="why-grid reveal">
-      <div class="why-card">
-        <div class="why-icon">🔺</div>
-        <div class="why-title">New Geometry, New Efficiency</div>
-        <p class="why-desc">The icosahedron frame — inspired by nature's most structurally perfect form — captures wind from every direction with unprecedented efficiency and near-zero vibration.</p>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">🧠</div>
-        <div class="why-title">AI-Powered Climate Grid</div>
-        <p class="why-desc">Every GeoWind turbine is a smart sensor node. Together they form a decentralized climate intelligence network, delivering hyper-local weather and air quality data in real time.</p>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">🔇</div>
-        <div class="why-title">Whisper-Quiet at ≤45dB</div>
-        <p class="why-desc">Urban environments demand silence. GeoWind's unique geometry eliminates the harmonic blade noise that makes conventional turbines incompatible with people-first spaces.</p>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">⚡</div>
-        <div class="why-title">Starts at 4 m/s Wind</div>
-        <p class="why-desc">Most urban turbines need strong steady wind. GeoWind captures gentle city gusts that others miss — generating power where it was previously impossible.</p>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">🔌</div>
-        <div class="why-title">Zero Wiring Cost</div>
-        <p class="why-desc">No external power needed. Instant install on remote sites, urban parks, highways — no excavation. Powers CCTV, sensors, and streetlights completely off-grid.</p>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">🧩</div>
-        <div class="why-title">One Patent. Infinite Scale.</div>
-        <p class="why-desc">From GW600 to GW-Omega — same icosahedral geometry throughout. PCT/KR2023/019844 covers every model. One supply chain. Edge length is the only variable.</p>
-      </div>
+    <div class="picker" role="group" aria-label="모델 선택" id="picker"></div>
+    <div class="stage">
+      <div class="fig"><canvas id="scaleCanvas" role="img" aria-label="선택한 GeoWind 모델과 사람의 크기 비교 그림"></canvas></div>
+      <div class="spec" id="spec" aria-live="polite"></div>
+    </div>
+    <div class="facts2">
+      <div><h3>정이십면체 구조</h3><p>바람의 하중을 구조 전체에 고르게 나눠 진동을 줄이도록 설계했습니다.</p></div>
+      <div><h3>황금 노몬 날개</h3><p>36°–36°–108° 이등변삼각형. <b>cos 36° = φ/2</b>.</p></div>
+      <div><h3>회전 반지름</h3><p><b>R = (φ/2)·ℓ</b>. 10개 날개의 중점이 정십각형을 이룹니다.</p></div>
+      <div><h3>솔리디티 σ = 0.984</h3><p>높은 솔리디티로 낮은 풍속에서도 스스로 돌기 시작하도록 했습니다. BEM 이론으로 분석했습니다.</p></div>
+      <div><h3>스케일 불변</h3><p>GW80부터 GW1800까지 같은 식을 씁니다. σ = 0.984, Δθ = 36°는 크기와 관계없이 같습니다.</p></div>
+      <div><h3>기후 데이터</h3><p>온도·습도·기압·풍속 4종 센서와 온보드 AI로 분산형 <b>Grassroots Climate Grid</b>를 만듭니다.</p></div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section id="how">
-  <div class="how-inner">
-    <div class="reveal">
-      <div class="section-label">How It Works</div>
-      <h2 class="section-title">Wind In. Power Out.<br><em>Data Everywhere.</em></h2>
-      <p class="section-desc">Five seamlessly integrated stages transform urban air movement into clean electricity and actionable climate intelligence.</p>
+<section class="field band" id="field" aria-labelledby="h-field">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-field">이미 교실과 옥상에서 돌고 있습니다.</h2>
+      <p>한국의 고등학교 옥상부터 베트남 유치원, 콜롬비아와 멕시코의 교실까지, GeoWind로 전기를 만들고 바람을 배웁니다.</p>
     </div>
-    <div class="steps reveal">
-      <div class="step">
-        <div class="step-num">01</div>
-        <div class="step-content">
-          <h4>Wind Capture</h4>
-          <p>The icosahedron frame catches omnidirectional urban airflow — even turbulent, low-speed gusts from 4 m/s — that conventional blades cannot harness.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">02</div>
-        <div class="step-content">
-          <h4>Rotation & Generation</h4>
-          <p>The geodesic sail structure converts kinetic energy into rotation with minimal noise and vibration, spinning the precision-engineered generator core.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">03</div>
-        <div class="step-content">
-          <h4>Smart Rectification</h4>
-          <p>Advanced power conversion electronics clean and condition the electrical output for immediate use, battery storage, or seamless grid tie-in.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">04</div>
-        <div class="step-content">
-          <h4>Storage & Integration</h4>
-          <p>Intelligent battery management and inverter systems ensure stable power delivery 24/7, with API-ready outputs for building management and IoT platforms.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">05</div>
-        <div class="step-content">
-          <h4>Climate Data Cloud</h4>
-          <p>Onboard sensors continuously stream wind speed, temperature, humidity, and air quality data to the GeoWind AI grid — building a living climate intelligence map of your city.</p>
-        </div>
-      </div>
+    <div class="mosaic" id="mosaic"><figure class="ph a" style="margin:0"><img src="images/rooftop-sky.jpg" alt="흰색 프레임의 정이십면체 GeoWind 풍력 터빈이 학교 옥상에 설치된 모습" loading="lazy"><span>완성된 설치 모습, 흐린 날</span></figure><figure class="ph b" style="margin:0"><img src="images/school-dusk.jpg" alt="한국의 벽돌 고등학교 건물 옥상에 설치된 GeoWind 로터 두 대" loading="lazy"><span>운동장에서 본 학교 옥상의 로터 두 대</span></figure><figure class="ph c" style="margin:0"><img src="images/kindergarten-wings.jpg" alt="아이들이 작은 GeoWind 모형의 날개에 그림을 그리는 모습" loading="lazy"><span>유치원 아이들이 직접 날개를 꾸미는 모습, 호치민</span></figure><figure class="ph d" style="margin:0"><img src="images/wing-detail.jpg" alt="하늘을 배경으로 한 접힌 알루미늄 날개 클로즈업" loading="lazy"><span>날개 디테일</span></figure><figure class="ph e" style="margin:0"><img src="images/oido-test.jpg" alt="오이도 해안 산책로에서 GeoWind 로터를 시험하는 모습" loading="lazy"><span>오이도 해안 필드 테스트</span></figure><figure class="ph f" style="margin:0"><img src="images/rooftop-night.jpg" alt="밤에 조명을 받은 학교 옥상의 GeoWind 로터" loading="lazy"><span>밤에 불을 밝힌 로터</span></figure><figure class="ph g" style="margin:0"><img src="images/ces-2026.jpg" alt="라스베이거스 CES 2026 GeoWind 부스 주변의 관람객" loading="lazy"><span>CES 2026 부스를 찾은 관람객, 라스베이거스</span></figure></div>
+  </div>
+</section>
+
+<section class="rec band" id="awards" aria-labelledby="h-awards">
+  <div class="wrap">
+    <h2 id="h-awards">국제 수상과 학문적 검증</h2>
+    <div class="list">
+      <a class="row" href="https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/" target="_blank" rel="noopener"><span class="yr">2026 · CES</span><div><h3>CES Innovation Awards Honoree</h3><p>지속가능성 및 에너지 전환 부문. Grassroots Climate Grid: AI 기반 풍력·기후 인프라.</p></div><span class="go">CES.tech에서 보기</span></a>
+      <a class="row" href="https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799" target="_blank" rel="noopener"><span class="yr">2026 · iF</span><div><h3>iF Design Award Winner</h3><p>GeoWind GW1200 Geodesic Vertical Axis Wind Turbine.</p></div><span class="go">iF에서 보기</span></a>
+      <a class="row" href="https://arxiv.org/abs/2603.00017" target="_blank" rel="noopener"><span class="yr">2026 · arXiv</span><div><h3>수학 논문 (math.GM, v2)</h3><p>arXiv:2603.00017 · DOI 10.48550/arXiv.2603.00017. 공학 논문은 MDPI Designs 심사 중.</p></div><span class="go">논문 보기</span></a>
+      <a class="row" href="https://patents.google.com/patent/WO2024195964A1/en" target="_blank" rel="noopener"><span class="yr">특허</span><div><h3>PCT/KR2023/019844</h3><p>풍력 발전 장치 (WO2024195964A1) 국제 특허 출원. 발명자 전영준.</p></div><span class="go">Google Patents에서 보기</span></a>
     </div>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-<section id="products">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label">Products</div>
-      <h2 class="section-title">Three Turbines.<br><em>Every Scale.</em></h2>
-      <p class="section-desc">From portable demonstration units to campus-scale microgrids — GeoWind's product line covers every deployment context with purpose-built engineering.</p>
+<section class="doc band" aria-labelledby="h-doc">
+  <div class="wrap">
+    <div>
+      <h2 id="h-doc">기술 문서</h2>
+      <p>수학적 원리, CFD 결과, POC 현황, 파라메트릭 설계표, 제조 공법을 한 문서에 정리했습니다.</p>
     </div>
-    <div class="product-grid reveal">
-      <div class="product-card">
-        <div class="product-header">
-          <div class="product-tag">Portable · Demo · IoT</div>
-          <span class="product-icon">🌀</span>
-          <div class="product-name">GW600</div>
-          <div class="product-role">Technology Proof · Edge Node</div>
-        </div>
-        <div class="product-specs">
-          <div class="spec-row"><span class="spec-key">Noise Level</span><span class="spec-val">≤45 dB</span></div>
-          <div class="spec-row"><span class="spec-key">Cut-in Speed</span><span class="spec-val">≈4 m/s</span></div>
-          <div class="spec-row"><span class="spec-key">Deployment</span><span class="spec-val">Portable / Ground</span></div>
-          <div class="spec-row"><span class="spec-key">Use Case</span><span class="spec-val">Demo · Signage · IoT</span></div>
-        </div>
-        <div class="product-footer">
-          <a href="#contact" class="product-cta">Pre-order GW600 →</a>
-        </div>
-      </div>
-      <div class="product-card featured">
-        <div class="product-header">
-          <div class="most-popular">Most Popular</div>
-          <div class="product-tag featured-tag">Rooftop · Urban · Commercial</div>
-          <span class="product-icon">⚡</span>
-          <div class="product-name">GW1200</div>
-          <div class="product-role">Entry Point · Real Commercial Use</div>
-        </div>
-        <div class="product-specs">
-          <div class="spec-row"><span class="spec-key">Noise Level</span><span class="spec-val">≤45 dB</span></div>
-          <div class="spec-row"><span class="spec-key">Target</span><span class="spec-val">Urban Rooftops</span></div>
-          <div class="spec-row"><span class="spec-key">Scalability</span><span class="spec-val">Array-ready</span></div>
-          <div class="spec-row"><span class="spec-key">Integration</span><span class="spec-val">Battery · Lighting · IoT</span></div>
-        </div>
-        <div class="product-footer">
-          <a href="#contact" class="product-cta">Pre-order GW1200 →</a>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-header">
-          <div class="product-tag">Campus · Port · Industrial</div>
-          <span class="product-icon">🏭</span>
-          <div class="product-name">GW1800</div>
-          <div class="product-role">★ 2026 Commercial Target</div>
-        </div>
-        <div class="product-specs">
-          <div class="spec-row"><span class="spec-key">Frame</span><span class="spec-val">Steel-Grade Sails</span></div>
-          <div class="spec-row"><span class="spec-key">Scale</span><span class="spec-val">Large / Industrial</span></div>
-          <div class="spec-row"><span class="spec-key">Use Case</span><span class="spec-val">Microgrid · Port · Campus</span></div>
-          <div class="spec-row"><span class="spec-key">Data</span><span class="spec-val">Full Climate Sensor Suite</span></div>
-        </div>
-        <div class="product-footer">
-          <a href="#contact" class="product-cta">Request Quote →</a>
-        </div>
-      </div>
-    </div>
+    <a class="btn" href="tech-kor">기술 문서 보기</a>
   </div>
 </section>
+</main>
 
-<!-- PLATFORM SCALE -->
-<section id="platform">
-  <div class="platform-inner">
-    <div class="reveal">
-      <div class="section-label">Platform</div>
-      <h2 class="section-title">One Geometry.<br><em>Infinite Scale.</em></h2>
-      <p class="section-desc">Every model shares one icosahedral design. One patent covers them all. One supply chain serves them all. Edge length is the only variable.</p>
-    </div>
-    <div class="scale-row reveal">
-      <div class="scale-item">
-        <div class="scale-bar" style="height:24px"></div>
-        <div class="scale-label">GW3.5</div>
-        <div class="scale-sub">3.5mm<br>Desk / PoC</div>
-      </div>
-      <div class="scale-item">
-        <div class="scale-bar" style="height:48px"></div>
-        <div class="scale-label">GW600</div>
-        <div class="scale-sub">1.2m<br>edge 1.2m</div>
-      </div>
-      <div class="scale-item highlight">
-        <div class="scale-bar" style="height:96px"></div>
-        <div class="scale-label">GW1200</div>
-        <div class="scale-sub">2.4m<br>edge 2.4m</div>
-      </div>
-      <div class="scale-item highlight">
-        <div class="scale-bar" style="height:140px"></div>
-        <div class="scale-label">GW1800 ★</div>
-        <div class="scale-sub">3.5m<br>edge 3.5m</div>
-      </div>
-      <div class="scale-item">
-        <div class="scale-bar" style="height:200px"></div>
-        <div class="scale-label">GW3600</div>
-        <div class="scale-sub">7.0m<br>edge 7.0m</div>
-      </div>
-      <div class="scale-item">
-        <div class="scale-bar" style="height:260px; opacity:0.4; border-style:dashed;"></div>
-        <div class="scale-label">GW-Ω</div>
-        <div class="scale-sub">City-scale<br>Long-term vision</div>
-      </div>
-    </div>
-    <div class="platform-note reveal">
-      <div class="platform-note-icon">🔬</div>
-      <div class="platform-note-text">
-        <p><strong>Scale economics work in our favor.</strong> Output grows as d² while manufacturing cost grows as d^1.6 — larger models deliver better cost-per-watt at every step up. PCT/KR2023/019844 covers all models across KR · US · CA · EU · CN · JP · IN · VN.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CLIMATE CRISIS — NEW SECTION -->
-<section id="climate">
-  <div class="climate-hero">
-    <div class="climate-hero-inner">
-      <div class="reveal">
-        <div class="climate-event-tag">
-          <span class="climate-event-dot"></span>
-          Real Event · May 31, 2026 · Harbin, China
-        </div>
-        <div class="climate-grid">
-          <div>
-            <h2 class="climate-headline">Day turned to night<br>in <em>seconds.</em></h2>
-            <p class="climate-body">A catastrophic dust storm carrying 148 km/h winds struck Harbin — a city of 10 million, over 1,000 km from the nearest desert. Trees collapsed. Buildings torn apart. A roller coaster stopped mid-air, passengers suspended helplessly. <strong style="color:var(--white)">Zero advance warning at street level.</strong></p>
-            <p class="climate-body">130+ cities were affected across China in 2026. AQI hit 500 maximum in Beijing. Average annual dust storm damage: $6.5B.</p>
-            <p style="font-size:15px;color:var(--muted);line-height:1.7;font-style:italic;">"The value of hyper-local climate data cannot be measured in kilowatt-hours. It is measured in lives."</p>
-          </div>
-          <div class="climate-stats">
-            <div class="climate-stat">
-              <div class="climate-stat-val">148 km/h</div>
-              <div class="climate-stat-label">Peak wind · Harbin May 31, 2026</div>
-            </div>
-            <div class="climate-stat">
-              <div class="climate-stat-val">130+</div>
-              <div class="climate-stat-label">Cities affected by China's 2026 sandstorm events</div>
-            </div>
-            <div class="climate-stat">
-              <div class="climate-stat-val">$6.5B/yr</div>
-              <div class="climate-stat-label">Average annual dust storm damage in China alone</div>
-            </div>
-            <div class="climate-stat" style="border-left-color:rgba(0,229,204,0.5);">
-              <div class="climate-stat-val" style="color:var(--teal);">20–30min</div>
-              <div class="climate-stat-label">Early warning GeoWind nodes can provide</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="climate-gap">
-    <div class="gap-grid reveal">
-      <div class="gap-card bad">
-        <div class="gap-card-title">❌ What Exists Today</div>
-        <div class="gap-list">
-          <div class="gap-item"><span class="gap-item-icon">—</span>National stations placed kilometers apart, measuring regional averages only</div>
-          <div class="gap-item"><span class="gap-item-icon">—</span>No data on which street, which intersection will be hit — and when</div>
-          <div class="gap-item"><span class="gap-item-icon">—</span>Monitoring stations cost $50,000+ each — too expensive for block-level density</div>
-          <div class="gap-item"><span class="gap-item-icon">—</span>No automated micro-warning for outdoor facilities, traffic, emergency services</div>
-        </div>
-      </div>
-      <div class="gap-card good">
-        <div class="gap-card-title">✅ With GeoWind Climate Grid</div>
-        <div class="gap-list">
-          <div class="gap-item"><span class="gap-item-icon">→</span>Nodes at block-level density — self-powered, no wiring, instant deploy</div>
-          <div class="gap-item"><span class="gap-item-icon">→</span>Micro-pressure drops detected 20–30 minutes before impact at street level</div>
-          <div class="gap-item"><span class="gap-item-icon">→</span>1/10th the cost of conventional stations · 10× deployment density</div>
-          <div class="gap-item"><span class="gap-item-icon">→</span>The roller coaster stops before the storm arrives. People evacuate. Lives are saved.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="climate-thesis reveal">
-      <div class="section-label" style="margin-bottom:20px;">The GeoWind Thesis</div>
-      <blockquote>"GeoWind turbines generate energy as a byproduct.<br>What they generate as a primary output — real-time,<br>hyper-local climate intelligence — is infrastructure<br>no one has deployed at scale. <em>Until now.</em>"</blockquote>
-      <div class="cost-compare">
-        <div class="cost-item">
-          <div class="cost-val">$50K+</div>
-          <div class="cost-desc">Cost per conventional<br>weather station</div>
-        </div>
-        <div class="cost-item">
-          <div class="cost-val" style="color:var(--muted);">vs.</div>
-        </div>
-        <div class="cost-item">
-          <div class="cost-val">GeoWind</div>
-          <div class="cost-desc">Self-powered · zero wiring<br>10× density · 1/10th cost</div>
-        </div>
-        <div class="cost-item">
-          <div class="cost-val gold">Priceless</div>
-          <div class="cost-desc">Value of early warning<br>in extreme weather events</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- IR CTA -->
-    <div class="ir-cta-wrap" style="padding:0;">
-      <div class="ir-cta reveal">
-        <div>
-          <div class="ir-cta-label">Full Investor Deck</div>
-          <h3>Extreme weather is the <em>market signal.</em><br>GeoWind is the infrastructure.</h3>
-          <p>The Harbin event is one data point. Our investor deck covers the full climate data thesis — market sizing, unit economics, the AI grid roadmap, and why no one has solved this until now.</p>
-          <div class="ir-checklist">
-            <div class="ir-check"><span>✓</span> Full climate data market analysis</div>
-            <div class="ir-check"><span>✓</span> Technology & unit economics</div>
-            <div class="ir-check"><span>✓</span> 18-month deployment roadmap</div>
-          </div>
-        </div>
-        <div class="ir-buttons">
-          <a href="https://ir.geowind.kr" class="btn-ir-primary">View IR Deck →</a>
-          <a href="mailto:info@geowind.kr?subject=IR%20Deck%20Request" class="btn-ir-secondary">Request via Email</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CES 2027 -->
-<section id="ces2027">
-  <div class="container">
-    <div class="ces-grid">
-      <div class="reveal">
-        <div class="section-label">CES 2027 · Eureka Park</div>
-        <h2 class="section-title">Next Frontier:<br>Wind That Deploys<br><em>Anywhere.</em></h2>
-        <p class="section-desc">We plan to bring GW1800 Air to CES 2027 Eureka Park — a full-scale urban wind turbine that sets up like an air tent. No crane. No foundation. No days of installation.</p>
-        <span class="badge badge-gold" style="margin-bottom:0;">🚀 Planning to exhibit at Eureka Park · Jan 6–9, 2027 · Las Vegas</span>
-      </div>
-      <div class="reveal">
-        <div class="ces-visual">
-          <div class="section-label">GW1800 Air</div>
-          <div style="font-size:13px;color:var(--muted);letter-spacing:0.5px;margin-top:-8px;margin-bottom:12px;">Deployable Icosahedral Wind Turbine and Climate Data Node</div>
-          <figure class="ces-photo" id="cesPhoto" title="View 5-stage deployment sequence">
-            <picture>
-              <source srcset="images/gw1800-airtent-hero.webp" type="image/webp">
-              <img src="images/gw1800-airtent-hero.jpg" alt="GW1800 Air — Deployable Icosahedral Wind Turbine and Climate Data Node, fully deployed from a single carry case" loading="lazy">
-            </picture>
-          </figure>
-          <div class="ces-photo-hint">▸ Tap to view the 5-stage deployment sequence</div>
-          <p style="font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:8px;">The full power and intelligence of GW1800 — reimagined as a pneumatic pop-up structure. Inflate, generate, and collect climate data anywhere within 15 minutes of arrival.</p>
-          <div class="ces-steps">
-            <div class="ces-step">
-              <div class="ces-step-icon">📦</div>
-              <div>
-                <div class="ces-step-label">Step 01 — Pack</div>
-                <div class="ces-step-text">Entire system folds into a rugged carry case. No tools, no crane, no foundation required.</div>
-              </div>
-            </div>
-            <div class="ces-step">
-              <div class="ces-step-icon">💨</div>
-              <div>
-                <div class="ces-step-label">Step 02 — Inflate</div>
-                <div class="ces-step-text">Air-pressurized frame deploys in under 10 minutes. Locks fully rigid at operating pressure.</div>
-              </div>
-            </div>
-            <div class="ces-step">
-              <div class="ces-step-icon">⚡</div>
-              <div>
-                <div class="ces-step-label">Step 03 — Generate</div>
-                <div class="ces-step-text">Clean power + climate data streaming begins immediately. Full AI grid integration from first spin.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MOVEMENT -->
-<section id="movement">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label">Movement</div>
-      <h2 class="section-title">Own Your <em>Wind.</em></h2>
-    </div>
-    <p class="movement-intro reveal">For too long, energy has been something you buy — produced far away, owned by someone else. <strong>GeoWind is changing that.</strong> We believe every citizen deserves the right to produce, own, and share clean energy. Not someday. <strong>Right now.</strong></p>
-    <div class="movement-grid reveal">
-      <div class="movement-card">
-        <div class="movement-icon">⚡</div>
-        <div class="movement-title">Citizen Energy Production</div>
-        <p class="movement-desc">Install a GeoWind turbine and become an energy producer — not just a consumer. Feed surplus power back to your building, your neighbors, or the grid.</p>
-      </div>
-      <div class="movement-card">
-        <div class="movement-icon">🏘️</div>
-        <div class="movement-title">Community Energy Networks</div>
-        <p class="movement-desc">Connect with other GeoWind owners in your neighborhood to form a micro energy cooperative. Share power, share data, build resilience together — block by block.</p>
-      </div>
-      <div class="movement-card">
-        <div class="movement-icon">📊</div>
-        <div class="movement-title">Open Climate Commons</div>
-        <p class="movement-desc">Every GeoWind turbine contributes weather and air quality data to an open public dataset — free for researchers, city planners, and communities to use.</p>
-      </div>
-    </div>
-    <div class="reveal" style="margin-bottom:48px;">
-      <a href="https://movement.geowind.kr" class="btn-secondary" style="display:inline-flex;">
-        Join the Grassroots Climate Grid →
-      </a>
-      <p style="font-size:13px;color:var(--muted);margin-top:14px;">A citizen-led movement to own, produce, and share clean urban energy. Powered by GeoWind.</p>
-    </div>
-
-    <!-- OPEN HARDWARE -->
-    <div class="reveal" style="background:linear-gradient(135deg,rgba(0,229,204,0.05),rgba(201,168,76,0.03));border:1px solid var(--border-teal);border-radius:20px;padding:40px 48px;margin-bottom:48px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;">
-      <div>
-        <div class="section-label" style="margin-bottom:10px;">Open Hardware · schemes.geowind.kr</div>
-        <h3 style="font-family:'Syne',sans-serif;font-size:clamp(20px,2.5vw,28px);font-weight:800;letter-spacing:-0.8px;line-height:1.2;margin-bottom:12px;">
-          Build Your Own GeoWind.<br>
-          <em style="font-style:normal;color:var(--teal);">Makers in 30+ countries already have.</em>
-        </h3>
-        <p style="font-size:14px;color:var(--muted);line-height:1.7;max-width:520px;margin-bottom:8px;">Free STEP, STL, and DXF design files available for download. Build, learn, and share with the global maker community.</p>
-        <p style="font-size:12px;line-height:1.7;max-width:520px;margin-bottom:20px;padding:10px 14px;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);"><span style="color:var(--teal);font-weight:600;">Free for</span> <span style="color:var(--muted);">education, research, and non-commercial community building.</span><br><span style="color:#c8a96e;font-weight:600;">Commercial use</span> <span style="color:var(--muted);">(manufacturing, sales, deployment) requires written permission from GeoWind.</span></p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <span style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);font-size:12px;color:var(--muted);">⬡ STEP files</span>
-          <span style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);font-size:12px;color:var(--muted);">△ STL / 3D Print</span>
-          <span style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);font-size:12px;color:var(--muted);">▭ DXF / Laser Cut</span>
-          <span style="display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,0.04);border:1px solid var(--border);font-size:12px;color:var(--muted);">📄 Assembly Guide</span>
-        </div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:12px;min-width:180px;">
-        <a href="https://schemes.geowind.kr" target="_blank" class="btn-primary">
-          Download Files →
-        </a>
-        <a href="https://schemes.geowind.kr#newsletter" class="btn-secondary" style="font-size:13px;padding:12px 20px;text-align:center;justify-content:center;">
-          Join Maker Community
-        </a>
-      </div>
-    </div>
-
-    <div class="mission-box reveal">
-      <div>
-        <div class="mission-item-icon">🔬</div>
-        <div class="mission-item-title">Rethink Geometry</div>
-        <p class="mission-item-desc">The next energy revolution isn't about bigger turbines — it's about smarter shapes. The icosahedron is nature's most efficient structure, and we've made it spin.</p>
-      </div>
-      <div>
-        <div class="mission-item-icon">🌐</div>
-        <div class="mission-item-title">Democratize Climate Data</div>
-        <p class="mission-item-desc">Wind turbines shouldn't just make power — they should make cities smarter. GeoWind turns every installation into a climate intelligence node, free to the communities it serves.</p>
-      </div>
-      <div>
-        <div class="mission-item-icon">🤝</div>
-        <div class="mission-item-title">Build the Urban Energy Commons</div>
-        <p class="mission-item-desc">From Seoul rooftops to Singapore ports, we're building a distributed network of clean energy producers who own their power — and share their data for the greater good.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <div class="reveal">
-      <div class="section-label">Contact</div>
-      <h2 class="section-title">Let's Build Something<br><em>Worth the Wind.</em></h2>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <p style="font-size:17px;color:var(--muted);line-height:1.7;margin-bottom:8px;">Whether you're exploring a pilot project, pre-ordering a unit, or looking to invest — we respond within 24 hours.</p>
-        <div class="contact-item">
-          <div class="contact-item-icon">✉️</div>
-          <div>
-            <div class="contact-item-label">Email</div>
-            <div class="contact-item-val">info@geowind.kr</div>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item-icon">📱</div>
-          <div>
-            <div class="contact-item-label">Phone / WhatsApp</div>
-            <div class="contact-item-val">+82-10-2662-1327</div>
-            <div class="contact-item-sub">Mon–Fri 9:00–18:00 KST</div>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item-icon">📍</div>
-          <div>
-            <div class="contact-item-label">Headquarters</div>
-            <div class="contact-item-val">Seoul, Korea</div>
-            <div class="contact-item-sub">10, Jukjeon-ro, Giheung-gu, Yongin-si</div>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item-icon">🌐</div>
-          <div>
-            <div class="contact-item-label">Investor Relations</div>
-            <div class="contact-item-val"><a href="https://ir.geowind.kr" style="color:var(--teal);text-decoration:none;">ir.geowind.kr →</a></div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="form-row">
-          <div class="form-group">
-            <label class="form-label">Name *</label>
-            <input type="text" id="cname" class="form-input" placeholder="Your name">
-          </div>
-          <div class="form-group">
-            <label class="form-label">Email *</label>
-            <input type="email" id="cemail" class="form-input" placeholder="your@email.com">
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label class="form-label">Phone</label>
-            <input type="tel" id="cphone" class="form-input" placeholder="+1 234 567 8900">
-          </div>
-          <div class="form-group">
-            <label class="form-label">Company</label>
-            <input type="text" id="ccompany" class="form-input" placeholder="Company name">
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label class="form-label">Country *</label>
-            <select id="ccountry" class="form-select form-input">
-              <option value="">Select your country…</option>
-              <option value="India">🇮🇳 India</option>
-              <option value="USA">🇺🇸 USA</option>
-              <option value="Spain">🇪🇸 Spain</option>
-              <option value="Mexico">🇲🇽 Mexico</option>
-              <option value="Argentina">🇦🇷 Argentina</option>
-              <option value="Nigeria">🇳🇬 Nigeria</option>
-              <option value="Korea">🇰🇷 Korea</option>
-              <option value="Colombia">🇨🇴 Colombia</option>
-              <option value="Chile">🇨🇱 Chile</option>
-              <option value="Australia">🇦🇺 Australia</option>
-              <option value="Pakistan">🇵🇰 Pakistan</option>
-              <option value="Venezuela">🇻🇪 Venezuela</option>
-              <option value="Peru">🇵🇪 Peru</option>
-              <option value="Ecuador">🇪🇨 Ecuador</option>
-              <option value="Germany">🇩🇪 Germany</option>
-              <option value="Canada">🇨🇦 Canada</option>
-              <option value="UK">🇬🇧 UK</option>
-              <option value="Philippines">🇵🇭 Philippines</option>
-              <option value="Uruguay">🇺🇾 Uruguay</option>
-              <option value="Dominican Republic">🇩🇴 Dominican Republic</option>
-              <option value="" disabled>──────────────</option>
-              <option value="Afghanistan">🇦🇫 Afghanistan</option>
-              <option value="Albania">🇦🇱 Albania</option>
-              <option value="Algeria">🇩🇿 Algeria</option>
-              <option value="Andorra">🇦🇩 Andorra</option>
-              <option value="Angola">🇦🇴 Angola</option>
-              <option value="Antigua and Barbuda">🇦🇬 Antigua and Barbuda</option>
-              <option value="Armenia">🇦🇲 Armenia</option>
-              <option value="Austria">🇦🇹 Austria</option>
-              <option value="Azerbaijan">🇦🇿 Azerbaijan</option>
-              <option value="Bahamas">🇧🇸 Bahamas</option>
-              <option value="Bahrain">🇧🇭 Bahrain</option>
-              <option value="Bangladesh">🇧🇩 Bangladesh</option>
-              <option value="Barbados">🇧🇧 Barbados</option>
-              <option value="Belarus">🇧🇾 Belarus</option>
-              <option value="Belgium">🇧🇪 Belgium</option>
-              <option value="Belize">🇧🇿 Belize</option>
-              <option value="Benin">🇧🇯 Benin</option>
-              <option value="Bhutan">🇧🇹 Bhutan</option>
-              <option value="Bolivia">🇧🇴 Bolivia</option>
-              <option value="Bosnia and Herzegovina">🇧🇦 Bosnia and Herzegovina</option>
-              <option value="Botswana">🇧🇼 Botswana</option>
-              <option value="Brazil">🇧🇷 Brazil</option>
-              <option value="Brunei">🇧🇳 Brunei</option>
-              <option value="Bulgaria">🇧🇬 Bulgaria</option>
-              <option value="Burkina Faso">🇧🇫 Burkina Faso</option>
-              <option value="Burundi">🇧🇮 Burundi</option>
-              <option value="Cabo Verde">🇨🇻 Cabo Verde</option>
-              <option value="Cambodia">🇰🇭 Cambodia</option>
-              <option value="Cameroon">🇨🇲 Cameroon</option>
-              <option value="Central African Republic">🇨🇫 Central African Republic</option>
-              <option value="Chad">🇹🇩 Chad</option>
-              <option value="China">🇨🇳 China</option>
-              <option value="Comoros">🇰🇲 Comoros</option>
-              <option value="Congo">🇨🇬 Congo</option>
-              <option value="Costa Rica">🇨🇷 Costa Rica</option>
-              <option value="Croatia">🇭🇷 Croatia</option>
-              <option value="Cuba">🇨🇺 Cuba</option>
-              <option value="Cyprus">🇨🇾 Cyprus</option>
-              <option value="Czechia">🇨🇿 Czechia</option>
-              <option value="DR Congo">🇨🇩 DR Congo</option>
-              <option value="Denmark">🇩🇰 Denmark</option>
-              <option value="Djibouti">🇩🇯 Djibouti</option>
-              <option value="Dominica">🇩🇲 Dominica</option>
-              <option value="Egypt">🇪🇬 Egypt</option>
-              <option value="El Salvador">🇸🇻 El Salvador</option>
-              <option value="Equatorial Guinea">🇬🇶 Equatorial Guinea</option>
-              <option value="Eritrea">🇪🇷 Eritrea</option>
-              <option value="Estonia">🇪🇪 Estonia</option>
-              <option value="Eswatini">🇸🇿 Eswatini</option>
-              <option value="Ethiopia">🇪🇹 Ethiopia</option>
-              <option value="Fiji">🇫🇯 Fiji</option>
-              <option value="Finland">🇫🇮 Finland</option>
-              <option value="France">🇫🇷 France</option>
-              <option value="Gabon">🇬🇦 Gabon</option>
-              <option value="Gambia">🇬🇲 Gambia</option>
-              <option value="Georgia">🇬🇪 Georgia</option>
-              <option value="Ghana">🇬🇭 Ghana</option>
-              <option value="Greece">🇬🇷 Greece</option>
-              <option value="Grenada">🇬🇩 Grenada</option>
-              <option value="Guatemala">🇬🇹 Guatemala</option>
-              <option value="Guinea">🇬🇳 Guinea</option>
-              <option value="Guinea-Bissau">🇬🇼 Guinea-Bissau</option>
-              <option value="Guyana">🇬🇾 Guyana</option>
-              <option value="Haiti">🇭🇹 Haiti</option>
-              <option value="Honduras">🇭🇳 Honduras</option>
-              <option value="Hungary">🇭🇺 Hungary</option>
-              <option value="Iceland">🇮🇸 Iceland</option>
-              <option value="Indonesia">🇮🇩 Indonesia</option>
-              <option value="Iran">🇮🇷 Iran</option>
-              <option value="Iraq">🇮🇶 Iraq</option>
-              <option value="Ireland">🇮🇪 Ireland</option>
-              <option value="Israel">🇮🇱 Israel</option>
-              <option value="Italy">🇮🇹 Italy</option>
-              <option value="Ivory Coast">🇨🇮 Ivory Coast</option>
-              <option value="Jamaica">🇯🇲 Jamaica</option>
-              <option value="Japan">🇯🇵 Japan</option>
-              <option value="Jordan">🇯🇴 Jordan</option>
-              <option value="Kazakhstan">🇰🇿 Kazakhstan</option>
-              <option value="Kenya">🇰🇪 Kenya</option>
-              <option value="Kiribati">🇰🇮 Kiribati</option>
-              <option value="Kuwait">🇰🇼 Kuwait</option>
-              <option value="Kyrgyzstan">🇰🇬 Kyrgyzstan</option>
-              <option value="Laos">🇱🇦 Laos</option>
-              <option value="Latvia">🇱🇻 Latvia</option>
-              <option value="Lebanon">🇱🇧 Lebanon</option>
-              <option value="Lesotho">🇱🇸 Lesotho</option>
-              <option value="Liberia">🇱🇷 Liberia</option>
-              <option value="Libya">🇱🇾 Libya</option>
-              <option value="Liechtenstein">🇱🇮 Liechtenstein</option>
-              <option value="Lithuania">🇱🇹 Lithuania</option>
-              <option value="Luxembourg">🇱🇺 Luxembourg</option>
-              <option value="Madagascar">🇲🇬 Madagascar</option>
-              <option value="Malawi">🇲🇼 Malawi</option>
-              <option value="Malaysia">🇲🇾 Malaysia</option>
-              <option value="Maldives">🇲🇻 Maldives</option>
-              <option value="Mali">🇲🇱 Mali</option>
-              <option value="Malta">🇲🇹 Malta</option>
-              <option value="Marshall Islands">🇲🇭 Marshall Islands</option>
-              <option value="Mauritania">🇲🇷 Mauritania</option>
-              <option value="Mauritius">🇲🇺 Mauritius</option>
-              <option value="Micronesia">🇫🇲 Micronesia</option>
-              <option value="Moldova">🇲🇩 Moldova</option>
-              <option value="Monaco">🇲🇨 Monaco</option>
-              <option value="Mongolia">🇲🇳 Mongolia</option>
-              <option value="Montenegro">🇲🇪 Montenegro</option>
-              <option value="Morocco">🇲🇦 Morocco</option>
-              <option value="Mozambique">🇲🇿 Mozambique</option>
-              <option value="Myanmar">🇲🇲 Myanmar</option>
-              <option value="Namibia">🇳🇦 Namibia</option>
-              <option value="Nauru">🇳🇷 Nauru</option>
-              <option value="Nepal">🇳🇵 Nepal</option>
-              <option value="Netherlands">🇳🇱 Netherlands</option>
-              <option value="New Zealand">🇳🇿 New Zealand</option>
-              <option value="Nicaragua">🇳🇮 Nicaragua</option>
-              <option value="Niger">🇳🇪 Niger</option>
-              <option value="North Korea">🇰🇵 North Korea</option>
-              <option value="North Macedonia">🇲🇰 North Macedonia</option>
-              <option value="Norway">🇳🇴 Norway</option>
-              <option value="Oman">🇴🇲 Oman</option>
-              <option value="Palau">🇵🇼 Palau</option>
-              <option value="Palestine">🇵🇸 Palestine</option>
-              <option value="Panama">🇵🇦 Panama</option>
-              <option value="Papua New Guinea">🇵🇬 Papua New Guinea</option>
-              <option value="Paraguay">🇵🇾 Paraguay</option>
-              <option value="Poland">🇵🇱 Poland</option>
-              <option value="Portugal">🇵🇹 Portugal</option>
-              <option value="Qatar">🇶🇦 Qatar</option>
-              <option value="Romania">🇷🇴 Romania</option>
-              <option value="Russia">🇷🇺 Russia</option>
-              <option value="Rwanda">🇷🇼 Rwanda</option>
-              <option value="Saint Kitts and Nevis">🇰🇳 Saint Kitts and Nevis</option>
-              <option value="Saint Lucia">🇱🇨 Saint Lucia</option>
-              <option value="Saint Vincent and the Grenadines">🇻🇨 Saint Vincent and the Grenadines</option>
-              <option value="Samoa">🇼🇸 Samoa</option>
-              <option value="San Marino">🇸🇲 San Marino</option>
-              <option value="Sao Tome and Principe">🇸🇹 Sao Tome and Principe</option>
-              <option value="Saudi Arabia">🇸🇦 Saudi Arabia</option>
-              <option value="Senegal">🇸🇳 Senegal</option>
-              <option value="Serbia">🇷🇸 Serbia</option>
-              <option value="Seychelles">🇸🇨 Seychelles</option>
-              <option value="Sierra Leone">🇸🇱 Sierra Leone</option>
-              <option value="Singapore">🇸🇬 Singapore</option>
-              <option value="Slovakia">🇸🇰 Slovakia</option>
-              <option value="Slovenia">🇸🇮 Slovenia</option>
-              <option value="Solomon Islands">🇸🇧 Solomon Islands</option>
-              <option value="Somalia">🇸🇴 Somalia</option>
-              <option value="South Africa">🇿🇦 South Africa</option>
-              <option value="South Sudan">🇸🇸 South Sudan</option>
-              <option value="Sri Lanka">🇱🇰 Sri Lanka</option>
-              <option value="Sudan">🇸🇩 Sudan</option>
-              <option value="Suriname">🇸🇷 Suriname</option>
-              <option value="Sweden">🇸🇪 Sweden</option>
-              <option value="Switzerland">🇨🇭 Switzerland</option>
-              <option value="Syria">🇸🇾 Syria</option>
-              <option value="Tajikistan">🇹🇯 Tajikistan</option>
-              <option value="Tanzania">🇹🇿 Tanzania</option>
-              <option value="Thailand">🇹🇭 Thailand</option>
-              <option value="Timor-Leste">🇹🇱 Timor-Leste</option>
-              <option value="Togo">🇹🇬 Togo</option>
-              <option value="Tonga">🇹🇴 Tonga</option>
-              <option value="Trinidad and Tobago">🇹🇹 Trinidad and Tobago</option>
-              <option value="Tunisia">🇹🇳 Tunisia</option>
-              <option value="Turkey">🇹🇷 Turkey</option>
-              <option value="Turkmenistan">🇹🇲 Turkmenistan</option>
-              <option value="Tuvalu">🇹🇻 Tuvalu</option>
-              <option value="UAE">🇦🇪 UAE</option>
-              <option value="Uganda">🇺🇬 Uganda</option>
-              <option value="Ukraine">🇺🇦 Ukraine</option>
-              <option value="Uzbekistan">🇺🇿 Uzbekistan</option>
-              <option value="Vanuatu">🇻🇺 Vanuatu</option>
-              <option value="Vatican City">🇻🇦 Vatican City</option>
-              <option value="Vietnam">🇻🇳 Vietnam</option>
-              <option value="Yemen">🇾🇪 Yemen</option>
-              <option value="Zambia">🇿🇲 Zambia</option>
-              <option value="Zimbabwe">🇿🇼 Zimbabwe</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Inquiry Type *</label>
-            <select id="ctype" class="form-select form-input">
-            <option value="">Select an inquiry type</option>
-            <option>GW600 Pre-order</option>
-            <option>GW1200 Pre-order</option>
-            <option>GW1800 Bulk Order</option>
-            <option>Microgrid Design</option>
-            <option>Climate Data Solution</option>
-            <option>Investment / IR</option>
-            <option>Partnership Inquiry</option>
-            <option>Other</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-group">
-          <label class="form-label">Message *</label>
-          <textarea id="cmessage" class="form-textarea form-input" placeholder="Tell us about your project or question..."></textarea>
-        </div>
-        <button class="form-submit" onclick="submitInquiry(event)">Send Inquiry →</button>
-        <p class="form-note">Your information is kept secure and used only to respond to your inquiry.</p>
-        <div id="contactSuccess" style="display:none;margin-top:1rem;padding:1rem;border:1px solid var(--teal);color:var(--teal);font-size:0.85rem;text-align:center;">✓ Message sent! We'll respond within 24 hours.</div>
-        <div id="contactSuccess" style="display:none;margin-top:1rem;padding:1rem;border:1px solid var(--teal);color:var(--teal);font-size:0.85rem;text-align:center;">✓ Message sent! We'll respond within 24 hours.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <div class="footer-logo">
-          <span class="nav-logo-dot"></span>
-          GeoWind
-        </div>
-        <p class="footer-tagline">Revolutionary icosahedron wind turbines transforming urban energy and climate intelligence.</p>
-        <div class="footer-awards">
-          <a class="footer-award-badge" href="https://www.ces.tech/ces-innovation-awards/2026/grassroots-climate-grid-ai-powered-wind-climate-infrastructure-by-geowind/" target="_blank" rel="noopener" style="text-decoration:none">🏆 CES 2026</a>
-          <a class="footer-award-badge" href="https://ifdesign.com/en/winner-ranking/project/geowind-gw1200-geodesic-vertical-axis-wind-turbine/765799" target="_blank" rel="noopener" style="text-decoration:none">🎨 iF Design 2026</a>
-          <a class="footer-award-badge" href="https://patents.google.com/patent/WO2024195964A1/en" target="_blank" rel="noopener" style="text-decoration:none">PCT/KR2023/019844</a>
-        </div>
-      </div>
-      <div>
-        <div class="footer-col-title">Product</div>
-        <ul class="footer-links">
-          <li><a href="#products">GW600 Portable</a></li>
-          <li><a href="#products">GW1200 Rooftop</a></li>
-          <li><a href="#products">GW1800 Campus/Port</a></li>
-          <li><a href="#contact">Pre-order</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Company</div>
-        <ul class="footer-links">
-          <li><a href="#why">Technology</a></li>
-          <li><a href="#climate">Climate Data</a></li>
-          <li><a href="https://movement.geowind.kr">Movement →</a></li>
-          <li><a href="https://schemes.geowind.kr" target="_blank">Open Hardware →</a></li>
-          <li><a href="#contact">Contact Us</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Regional sites</div>
-        <ul class="footer-links">
-          <li><a href="https://geowind.us" hreflang="en-US">USA · geowind.us</a></li>
-          <li><a href="https://geowind.ca" hreflang="en-CA">Canada · geowind.ca</a></li>
-          <li><a href="https://geowind.ca/fr/" hreflang="fr-CA" lang="fr">Canada · Français</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Investors</div>
-        <ul class="footer-links">
-          <li><a href="https://ir.geowind.kr">IR Site →</a></li>
-          <li><a href="https://schemes.geowind.kr">Open Hardware →</a></li>
-          <li><a href="mailto:info@geowind.kr">info@geowind.kr</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 GeoWind. All rights reserved.</span>
-      <div style="display:flex;gap:24px;">
-        <a href="#">Privacy</a>
-        <a href="#">Terms</a>
-        <a href="https://schemes.geowind.kr">Open Hardware →</a>
-      </div>
-    </div>
+  <div class="wrap">
+    <div>GeoWind · 서울, 대한민국<br><a href="mailto:info@geowind.kr">info@geowind.kr</a><br><a href="https://patents.google.com/patent/WO2024195964A1/en" target="_blank" rel="noopener">PCT/KR2023/019844</a></div>
+    <nav aria-label="관련 링크">
+      <a href="tech-kor">기술 문서</a>
+      <a href="https://arxiv.org/abs/2603.00017" target="_blank" rel="noopener">arXiv 논문</a>
+      <a href="https://geowind.kr">geowind.kr</a>
+      <a href="https://geowind.us">geowind.us</a>
+      <a href="https://geowind.ca">geowind.ca</a>
+      <a href="https://www.instagram.com/geowind.kr" target="_blank" rel="noopener">Instagram</a>
+    </nav>
   </div>
 </footer>
-
-<!-- CES 2027 — 5-stage deployment sequence lightbox -->
-<div class="seq-lightbox" id="seqLightbox" role="dialog" aria-modal="true" aria-label="GW1800 Air deployment sequence">
-  <button class="seq-close" id="seqClose" aria-label="Close">✕</button>
-  <div class="seq-lightbox-inner">
-    <picture>
-      <source srcset="images/gw1800-airtent-sequence.webp" type="image/webp">
-      <img src="images/gw1800-airtent-sequence.jpg" alt="GW1800 Air deployment sequence — Stage 1 to Stage 5, from packed case to fully deployed icosahedral wind turbine and climate data node" loading="lazy">
-    </picture>
-    <div class="seq-lightbox-caption">GW1800 Air — Deployment Sequence · Stage 1–5</div>
-  </div>
-</div>
-
 <script>
-// CES sequence lightbox
-(function() {
-  const photo = document.getElementById('cesPhoto');
-  const box = document.getElementById('seqLightbox');
-  const closeBtn = document.getElementById('seqClose');
-  if (!photo || !box) return;
-  function openBox() { box.classList.add('open'); document.body.style.overflow = 'hidden'; }
-  function closeBox() { box.classList.remove('open'); document.body.style.overflow = ''; }
-  photo.addEventListener('click', openBox);
-  closeBtn.addEventListener('click', closeBox);
-  box.addEventListener('click', function(e) { if (e.target === box) closeBox(); });
-  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeBox(); });
-})();
-</script>
+{
+const PHI=(1+Math.sqrt(5))/2;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-<script>
-// Reveal on scroll
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry, i) => {
-    if (entry.isIntersecting) {
-      setTimeout(() => entry.target.classList.add('visible'), i * 80);
-    }
-  });
-}, { threshold: 0.08 });
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-// Mobile hamburger menu
-(function() {
-  var burger = document.getElementById('navBurger');
-  var menu = document.getElementById('mobileMenu');
-  var overlay = document.getElementById('mobileMenuOverlay');
-  if (!burger || !menu) return;
-  function closeMenu() {
-    burger.classList.remove('open');
-    menu.classList.remove('open');
-    if (overlay) overlay.classList.remove('open');
-    burger.setAttribute('aria-expanded', 'false');
-    document.body.style.overflow = '';
-  }
-  function toggleMenu() {
-    var isOpen = menu.classList.toggle('open');
-    burger.classList.toggle('open', isOpen);
-    if (overlay) overlay.classList.toggle('open', isOpen);
-    burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  }
-  burger.addEventListener('click', toggleMenu);
-  if (overlay) overlay.addEventListener('click', closeMenu);
-  menu.querySelectorAll('a').forEach(function(a) {
-    a.addEventListener('click', closeMenu);
-  });
-  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeMenu(); });
-})();
-
-// Nav shrink on scroll (responsive padding)
-window.addEventListener('scroll', () => {
-  var isMobile = window.innerWidth <= 768;
-  var pad = window.scrollY > 60
-    ? (isMobile ? '14px 20px' : '14px 48px')
-    : (isMobile ? '14px 20px' : '20px 48px');
-  document.querySelector('nav').style.padding = pad;
-});
-
-// Contact form submit
-const INQUIRY_URL = 'https://script.google.com/macros/s/AKfycbyg9G9IR7LeKMjEXSvheGax2mLqD8AChXVAHb2vJ1-zcUVbZ0znNLJ4eS7NJnn_MO9y/exec';
-
-async function submitInquiry(e) {
-  e.preventDefault();
-  const name = document.getElementById('cname').value.trim();
-  const email = document.getElementById('cemail').value.trim();
-  const message = document.getElementById('cmessage').value.trim();
-  const country = document.getElementById('ccountry').value.trim();
-  if (!name || !email || !message || !country) { alert('Please fill in name, email, country, and message.'); return; }
-  const btn = document.querySelector('.form-submit');
-  btn.textContent = 'Sending...';
-  btn.disabled = true;
-  const params = new URLSearchParams({
-    sheet: '지오윈드 Inquiry',
-    name,
-    email,
-    phone: document.getElementById('cphone').value.trim(),
-    company: document.getElementById('ccompany').value.trim(),
-    country,
-    inquiry_type: document.getElementById('ctype').value,
-    message,
-    timestamp: new Date().toISOString()
-  });
-  try {
-    await fetch(INQUIRY_URL + '?' + params.toString(), { method: 'GET', mode: 'no-cors' });
-    btn.textContent = 'Sent ✓';
-    document.getElementById('contactSuccess').style.display = 'block';
-  } catch(err) {
-    btn.textContent = 'Send Inquiry →';
-    btn.disabled = false;
-    alert('Something went wrong. Please email us at info@geowind.kr');
-  }
+/* icosahedron with poles on the vertical axis, unit circumradius */
+const V=[[0,1,0]];
+for(let i=0;i<5;i++){const a=i*2*Math.PI/5;V.push([Math.cos(a)*2/Math.sqrt(5),1/Math.sqrt(5),Math.sin(a)*2/Math.sqrt(5)])}
+for(let i=0;i<5;i++){const a=(i+.5)*2*Math.PI/5;V.push([Math.cos(a)*2/Math.sqrt(5),-1/Math.sqrt(5),Math.sin(a)*2/Math.sqrt(5)])}
+V.push([0,-1,0]);
+const F=[];
+for(let i=0;i<5;i++){const n=(i+1)%5;
+  F.push({v:[0,1+i,1+n],wing:1});
+  F.push({v:[11,6+i,6+n],wing:1});
+  F.push({v:[1+i,1+n,6+i],wing:0});
+  F.push({v:[1+n,6+i,6+n],wing:0});
 }
-</script>
-
-<script>
-(function() {
-  const STATS_URL = 'https://script.google.com/macros/s/AKfycbyg9G9IR7LeKMjEXSvheGax2mLqD8AChXVAHb2vJ1-zcUVbZ0znNLJ4eS7NJnn_MO9y/exec?action=stats';
-
-  function animateCount(el, target, suffix) {
-    suffix = suffix || '';
-    var duration = 1400;
-    var start = performance.now();
-    function step(now) {
-      var progress = Math.min((now - start) / duration, 1);
-      var ease = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.round(target * ease) + suffix;
-      if (progress < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
+function project(p,ang,tilt){
+  let [x,y,z]=p;
+  const c=Math.cos(ang),s=Math.sin(ang);[x,z]=[x*c-z*s,x*s+z*c];
+  const ct=Math.cos(tilt),st=Math.sin(tilt);[y,z]=[y*ct-z*st,y*st+z*ct];
+  return [x,y,z];
+}
+function drawIco(ctx,cx,cy,R,ang,o){
+  const P=V.map(p=>project(p,ang,o.tilt??.28));
+  const faces=F.map(f=>{const z=(P[f.v[0]][2]+P[f.v[1]][2]+P[f.v[2]][2])/3;return{...f,z}}).sort((a,b)=>a.z-b.z);
+  ctx.lineJoin='round';
+  for(const f of faces){
+    ctx.beginPath();
+    f.v.forEach((k,i)=>{const X=cx+P[k][0]*R,Y=cy-P[k][1]*R;i?ctx.lineTo(X,Y):ctx.moveTo(X,Y)});
+    ctx.closePath();
+    const front=f.z>0;
+    if(f.wing){ctx.fillStyle=front?o.wingFront:o.wingBack;ctx.fill()}
+    ctx.strokeStyle=front?o.edge:o.edgeBack;ctx.lineWidth=o.lw;ctx.stroke();
   }
+  /* shaft */
+  ctx.strokeStyle=o.edge;ctx.lineWidth=o.lw*1.4;
+  ctx.beginPath();ctx.moveTo(cx,cy-R*1.08);ctx.lineTo(cx,cy+R*(o.mast??1.08));ctx.stroke();
+}
 
-  function setEl(id, text) {
-    var el = document.getElementById(id);
-    if (el) el.textContent = text;
-  }
+/* hero video */
+const hv=document.getElementById('heroVideo'),vc=document.getElementById('vctl');
+function setV(play){if(play){hv.play().catch(()=>{});vc.textContent='영상 멈춤';vc.setAttribute('aria-pressed','false')}else{hv.pause();vc.textContent='영상 재생';vc.setAttribute('aria-pressed','true')}}
+if(reduce)setV(false);
+vc.addEventListener('click',()=>setV(hv.paused));
 
-  fetch(STATS_URL)
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      var iq = data.inquiries || 0;
-      var ct = data.countries || 0;
-      var ctLabel = ct > 0 ? ct + '+' : '30+';
+/* scale */
+const M=[
+  {id:'GW80',edge:80,h:'160 mm',use:'CFD 시뮬레이션과 필드 테스트용 실증(POC) 모델.',tag:'POC 모델'},
+  {id:'GW600',edge:600,h:'1.2 m',use:'개인·오프그리드용 소형 모델. 배터리와 함께 독립 전원으로 씁니다.',tag:'오프그리드·휴대'},
+  {id:'GW1200',edge:1200,h:'2.4 m',use:'도심·상업시설·스마트시티용 플래그십. AI 기후 데이터 허브 내장. iF Design Award 2026 수상 모델.',tag:'플래그십'},
+  {id:'GW1800',edge:1800,h:'3.6 m',use:'산업·항만·대규모 설치용. 높은 토크와 내환경성.',tag:'산업·해안'}
+];
+let sel=2;
+const picker=document.getElementById('picker'),spec=document.getElementById('spec');
+picker.innerHTML=M.map((m,i)=>`<button type="button" id="pick-${m.id}" aria-pressed="${i===sel}">${m.id}</button>`).join('');
+const sc=document.getElementById('scaleCanvas'),sx=sc.getContext('2d');
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()||'#0d1b2e'}
+function drawScale(){
+  const r=devicePixelRatio||1,W=sc.clientWidth,H=sc.clientHeight;
+  sc.width=W*r;sc.height=H*r;sx.setTransform(r,0,0,r,0,0);sx.clearRect(0,0,W,H);
+  const ink=css('--ink'),mute=css('--mute'),line=css('--line');
+  const m=M[sel],d=m.edge/1000*2*Math.sin(2*Math.PI/5)*1; /* circumradius*2 */
+  const dia=m.edge/1000*1.9021,mast=Math.max(1.2,dia*.35);
+  const maxH=1800/1000*1.9021*1.35;
+  const ground=H-40,pad=28;
+  const ppm=Math.min((ground-pad)/(Math.max(maxH,2)),(W*.62)/(1800/1000*1.9021));
+  /* ground */
+  sx.strokeStyle=line;sx.lineWidth=1;sx.beginPath();sx.moveTo(16,ground+.5);sx.lineTo(W-16,ground+.5);sx.stroke();
+  /* metre ticks */
+  sx.fillStyle=mute;sx.font='13px Archivo,sans-serif';
+  for(let i=0;i<=Math.floor((ground-pad)/ppm);i+=W<520?2:1){const y=ground-i*ppm;sx.fillRect(16,y,6,1);if(i)sx.fillText(i+' m',26,y+4)}
+  /* person 1.75 m */
+  const px=Math.max(90,W*.2),ph=1.75*ppm;
+  sx.fillStyle=ink;
+  sx.beginPath();sx.arc(px,ground-ph+ph*.07,ph*.07,0,7);sx.fill();
+  sx.fillRect(px-ph*.09,ground-ph*.84,ph*.18,ph*.42);
+  sx.fillRect(px-ph*.08,ground-ph*.43,ph*.07,ph*.43);sx.fillRect(px+ph*.01,ground-ph*.43,ph*.07,ph*.43);
+  /* turbine */
+  const R=dia/2*ppm,cx=Math.min(W-R-24,px+ph*.4+R+Math.max(40,W*.08)),cy=ground-mast*ppm-R;
+  sx.strokeStyle=ink;sx.lineWidth=2;sx.beginPath();sx.moveTo(cx,ground);sx.lineTo(cx,cy);sx.stroke();
+  drawIco(sx,cx,cy,R,0.5,{wingFront:'rgba(21,97,184,.55)',wingBack:'rgba(21,97,184,.14)',edge:ink,edgeBack:line,lw:R>60?2:1.4,mast:0,tilt:.2});
+  sx.fillStyle=mute;sx.fillText('사람 1.75 m',px-30,ground+22);
+  const lbl=dia<1?`지름 약 ${Math.round(dia*1000)} mm`:`지름 약 ${dia.toFixed(1)} m`;sx.fillText(lbl,cx-sx.measureText(lbl).width/2,ground+22);
+}
+function renderSpec(){
+  const m=M[sel];
+  spec.innerHTML=`<h3>${m.id}</h3><p class="use">${m.use}</p><dl>
+    <dt>한 변 길이</dt><dd>${m.edge.toLocaleString('ko-KR')} mm</dd>
+    <dt>높이</dt><dd>약 ${m.h}</dd>
+    <dt>날개</dt><dd>10면, 극마다 5면</dd>
+    <dt>바람 방향</dt><dd>360° 전방향</dd>
+    <dt>시동 풍속 목표</dt><dd>4 m/s</dd>
+    <dt>구분</dt><dd>${m.tag}</dd></dl>
+    <p class="note">성능 수치는 설계 목표이며 인증 시험으로 확인할 예정입니다.</p>`;
+}
+picker.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=M.findIndex(m=>'pick-'+m.id===b.id);picker.querySelectorAll('button').forEach((x,i)=>x.setAttribute('aria-pressed',i===sel));renderSpec();drawScale()});
+const sro=new ResizeObserver(drawScale);sro.observe(sc);
+renderSpec();
 
-      // Hero stats
-      var heroIq = document.getElementById('gw-stat-inquiries');
-      if (heroIq) animateCount(heroIq, iq, '');
-
-      var heroCt = document.getElementById('gw-stat-countries');
-      if (heroCt && ct > 0) heroCt.textContent = ctLabel;
-
-      // Traction big number
-      var tracIq = document.getElementById('gw-traction-inquiries');
-      if (tracIq) animateCount(tracIq, iq, '');
-
-      // Traction label
-      var tracLabel = document.getElementById('gw-traction-label');
-      if (tracLabel && ct > 0) tracLabel.textContent = 'Inbound inquiries from ' + ctLabel + ' countries · $0 marketing spend';
-
-      // Section title number
-      var titleNum = document.getElementById('gw-title-num');
-      if (titleNum) animateCount(titleNum, iq, '');
-
-      // Award desc
-      setEl('gw-award-iq1', iq);
-      setEl('gw-award-iq2', iq);
-
-      // Unmapped notes
-      if (data.unmapped != null && data.unmapped > 0) {
-        var mapped = iq - data.unmapped;
-        var note = mapped + ' mapped · ' + data.unmapped + ' country unidentified';
-        setEl('gw-unmapped-note', note);
-        setEl('gw-traction-unmapped', note);
-      }
-
-      // Ticker items
-      var tickerText = iq + ' Inbound Inquiries';
-      var countriesText = ctLabel + ' Countries';
-      ['gw-ticker-1','gw-ticker-2'].forEach(function(id) { setEl(id, tickerText); });
-      ['gw-ticker-countries-1','gw-ticker-countries-2'].forEach(function(id) { setEl(id, countriesText); });
-    })
-    .catch(function() {
-      // fallback: leave existing static values
-    });
-})();
+}
 </script>
 </body>
 </html>
