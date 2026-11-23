@@ -235,7 +235,7 @@ p,li,dd,span{word-break:keep-all}
     <source src="images/hero-loop.mp4" type="video/mp4">
   </video>
   <button class="vctl" id="vctl" type="button" aria-pressed="false">영상 멈춤</button>
-  <h1 id="h1"><span>기하학이</span><span>에너지가</span><span>되는 곳.</span></h1>
+  <h1 id="h1"><span>기하학이</span> <span>에너지가</span> <span>되는 곳.</span></h1>
   <div class="foot">
     <div>
       <p>정이십면체 하나의 기하학으로 설계한 수직축 풍력 터빈입니다. 황금비(φ)로 만든 날개가 모든 방향의 바람을 받습니다.<span class="en-sub">Where Geometry Becomes Energy</span></p>
@@ -387,11 +387,12 @@ let sel=2;
 const picker=document.getElementById('picker'),spec=document.getElementById('spec');
 picker.innerHTML=M.map((m,i)=>`<button type="button" id="pick-${m.id}" aria-pressed="${i===sel}">${m.id}</button>`).join('');
 const sc=document.getElementById('scaleCanvas'),sx=sc.getContext('2d');
-function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()||'#0d1b2e'}
+function css(v){const p=document.createElement('i');p.style.color='var('+v+')';p.style.display='none';document.body.appendChild(p);const c=getComputedStyle(p).color;p.remove();return c||'#0d1b2e'}
+function isDark(c){const m=c.match(/\d+(\.\d+)?/g);return m?(+m[0]*.299+ +m[1]*.587+ +m[2]*.114)>140:false}
 function drawScale(){
   const r=devicePixelRatio||1,W=sc.clientWidth,H=sc.clientHeight;
   sc.width=W*r;sc.height=H*r;sx.setTransform(r,0,0,r,0,0);sx.clearRect(0,0,W,H);
-  const ink=css('--ink'),mute=css('--mute'),line=css('--line');
+  const ink=css('--ink'),mute=css('--mute'),line=css('--line'),dk=isDark(ink);
   const m=M[sel],d=m.edge/1000*2*Math.sin(2*Math.PI/5)*1; /* circumradius*2 */
   const dia=m.edge/1000*1.9021,mast=Math.max(1.2,dia*.35);
   const maxH=1800/1000*1.9021*1.35;
@@ -411,7 +412,7 @@ function drawScale(){
   /* turbine */
   const R=dia/2*ppm,cx=Math.min(W-R-24,px+ph*.4+R+Math.max(40,W*.08)),cy=ground-mast*ppm-R;
   sx.strokeStyle=ink;sx.lineWidth=2;sx.beginPath();sx.moveTo(cx,ground);sx.lineTo(cx,cy);sx.stroke();
-  drawIco(sx,cx,cy,R,0.5,{wingFront:'rgba(21,97,184,.55)',wingBack:'rgba(21,97,184,.14)',edge:ink,edgeBack:line,lw:R>60?2:1.4,mast:0,tilt:.2});
+  drawIco(sx,cx,cy,R,0.5,{wingFront:dk?'rgba(110,170,245,.55)':'rgba(21,97,184,.55)',wingBack:dk?'rgba(110,170,245,.16)':'rgba(21,97,184,.14)',edge:ink,edgeBack:line,lw:R>60?2:1.4,mast:0,tilt:.2});
   sx.fillStyle=mute;sx.fillText('사람 1.75 m',px-30,ground+22);
   const lbl=dia<1?`지름 약 ${Math.round(dia*1000)} mm`:`지름 약 ${dia.toFixed(1)} m`;sx.fillText(lbl,cx-sx.measureText(lbl).width/2,ground+22);
 }
@@ -428,6 +429,8 @@ function renderSpec(){
 }
 picker.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=M.findIndex(m=>'pick-'+m.id===b.id);picker.querySelectorAll('button').forEach((x,i)=>x.setAttribute('aria-pressed',i===sel));renderSpec();drawScale()});
 const sro=new ResizeObserver(drawScale);sro.observe(sc);
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',drawScale)}catch(e){}
+const tmo=new MutationObserver(drawScale);tmo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 renderSpec();
 
 }
